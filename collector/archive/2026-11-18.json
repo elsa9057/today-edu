@@ -1,0 +1,567 @@
+{
+  "date": "2026-11-18",
+  "generated_at": "2026-11-18T11:58:22.5465730+09:00",
+  "total": 237,
+  "items": [
+    {
+      "title": "[AM-PM] AI 부정행위에 수능 비상…교육부 대책 발표 外",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 18,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261117065233Z2H"
+    },
+    {
+      "title": "시험장에 '흑색 연필'만 허용…수능 하루 앞두고 필기구 반입 기준 변경",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 11,
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261118101544MPp"
+    },
+    {
+      "title": "수능 영어듣기 35분간 전국 ‘비행 금지’…비행기·헬리콥터·드론 모두 멈춘다",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 11,
+      "url": "https://www.khan.co.kr/article/202611171408001"
+    },
+    {
+      "title": "속보 경찰청, 수능 앞두고 내일 전국 '경계강화' 발령",
+      "publisher": "YTN",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 9,
+      "url": "https://www.ytn.co.kr/_ln/0103_202611180934350884"
+    },
+    {
+      "title": "수능일 아침 전국 영하권 추위…6년 만에 ‘수능 한파’",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 9,
+      "url": "https://www.khan.co.kr/article/202611171536001"
+    },
+    {
+      "title": "‘1타 강사’들 나섰다⋯현우진 “대통령 수능연기 결단 해야”",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 7,
+      "url": "https://www.kmib.co.kr/article/20261117500947"
+    },
+    {
+      "title": "‘수능 감독수당’ 교사는 17만원, 교육청 고위직은 수백만원",
+      "publisher": "중앙일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 8,
+      "url": "https://www.joongang.co.kr/article/25479511"
+    },
+    {
+      "title": "‘AI 부정행위’ 수능 번질라…대구교육청, 1·3교시 소매 걷어 집중 단속",
+      "publisher": "서울신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 7,
+      "url": "https://www.seoul.co.kr/news/society/2026/11/17/20261117500211"
+    },
+    {
+      "title": "수능 D-1 예비소집…AI 부정행위 논란에 감독 강화",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 6,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261118114007MdJ"
+    },
+    {
+      "title": "[단독] 서강대 편입생 ‘AI 부정행위 의혹’...학교 측 “공식 조사 착수, 사실이면 입학 취소”",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 7,
+      "url": "https://www.chosun.com/national/national_general/2026/11/17/T5HOYW3EVFGSBFBQQBIFIZ3DMY/"
+    },
+    {
+      "title": "교육부 “수능 연기 논의했지만 입시 혼란 더 크다 결론”",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.kmib.co.kr/article/20261117501055"
+    },
+    {
+      "title": "수능시험장 안팎 공공 와이파이 차단⋯휴대용 공유기 엄정 대응",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.kmib.co.kr/article/20261117501465"
+    },
+    {
+      "title": "에반, AI 부정행위 논란 속 '2027 수능' 수험생 응원..\"노력 빛나길\"",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.chosun.com/entertainments/music/2026/11/17/GY4DKOJTMRSTQZTDGFRDOMZUGI/"
+    },
+    {
+      "title": "수능 전날 늦은 오후부터 전국 비…찬바람에 체감온도 '뚝'",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.yna.co.kr/view/AKR20261118032800530"
+    },
+    {
+      "title": "’수능 풀이 생중계 예고’ 리트 만점자…“왜 하필 수능 당일이냐“ 와글",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 10,
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261117152739imF"
+    },
+    {
+      "title": "학교마다 ‘단추 스티커 대란’…대책 내놓고 물품 지급 안 해",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261118500318"
+    },
+    {
+      "title": "경기북부경찰, 수능 앞두고 AI 부정행위 단속·특별 교통관리",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 6,
+      "url": "https://www.kmib.co.kr/article/20261117500855"
+    },
+    {
+      "title": "교육부, 오늘 'AI 커닝' 추가 대책 발표...실효성 관건",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Lb3ZPdWZwb18xbWQ1aWt2bm1CTzVSR0x0UDJTUHdmQVZzSXlvN21vbTBfaHJhYXg2cmsxcmFSZkE5MTZhU2F5cDhsLXAtX05YSWE0ZGRuOGI4S1RmNHFPM2FMQUszd2YyQUpYUlpNUQ?oc=5"
+    },
+    {
+      "title": "돌연 총리로 바뀐 'AI 커닝 대책' 발표자… 배경엔 與 건의 있었다",
+      "publisher": "한국일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.hankookilbo.com/news/article/A2026111711370004219"
+    },
+    {
+      "title": "[속보]수능 이틀 앞둔 밤 경북 상주서 규모 3.6 지진…수험생·주민 ‘깜짝’",
+      "publisher": "서울신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.seoul.co.kr/news/society/2026/11/18/20261118500001"
+    },
+    {
+      "title": "\"위급재난문자 끌 수 있다…10분이면 가능\" 온라인 확산",
+      "publisher": "SBS",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008851564"
+    },
+    {
+      "title": "경찰, 수능 부정행위 관련 의심글 9건 확인 중⋯13건 삭제",
+      "publisher": "국민일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.kmib.co.kr/article/20261117501053"
+    },
+    {
+      "title": "[수능 D-1] 경남교육청, 와아피이 차단 등 부정행위 대응 강화",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261118069100052"
+    },
+    {
+      "title": "특수외국어 교육 시행령 개정안 국무회의 통과…시도교육청 역할 강화",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.unn.net/news/articleView.html?idxno=600781"
+    },
+    {
+      "title": "안민석 \"비리카르텔과의 전면전\"…교복 담합 의혹 고발 예고",
+      "publisher": "SBS",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008851419"
+    },
+    {
+      "title": "[속보] 한총리 \"수능 부정방지 일환 전국민 재난문자…양해 부탁\"",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZMFNDZEYyY3VKeFl0RjlrNm9MSmhLSXRjeTZRbXFlZ2VCZHhGNmpFMlVmZWRFejY3bGV1aDBoT3BWSUNHRmNqbEFJMHgwS1Y0UFJxb2dhbTdIQQ?oc=5"
+    },
+    {
+      "title": "[수능 D-1] 부산시교육청, AI 활용 부정행위 예방 공문 발송",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yna.co.kr/view/AKR20261118069900051"
+    },
+    {
+      "title": "경남교육청, 수능 ‘스마트 안경 전담 인력’ 교육",
+      "publisher": "KBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93MnpHMkFFdmtSWlNKNXBoVDhjZDNiUlNaSktwZnRRRHVUelVqZ1E1N0p5QmxVa3EtSENLSmVaUERFTFNnTWU1NkRrMEw4UUZDTXIwYkNPdm05Y1dLTl9xQVNjdi13dw?oc=5"
+    },
+    {
+      "title": "선문대, 전공 구분 없는 AI 교육혁신 본격 추진…교육과정 개편",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yna.co.kr/view/AKR20261118083900063"
+    },
+    {
+      "title": "[속보] “AI 커닝 하면 10년간 수능 못 본다”…당정, 부정행위에 초강수",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261118500326"
+    },
+    {
+      "title": "'수능 날 입으면 연행되는 옷'부터 인도 '속옷 시험'까지...수능 대책에 '풍자 밈' 등장 [앵커리포트]",
+      "publisher": "YTN",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56V0c0Z1FiZ2E2NDNLa0wtekp2NkFJZnU2Q1NwN1JTMEc5cXRucklyMEtONG9SR2pQYW9JeklXSnZoNExjVlphbFFKQlh6OU5hV1Nuem4ySTJoM2Z4MlRmOWdoWnU3ZWVWWS1sbU9rRGlMNEtSWmc?oc=5"
+    },
+    {
+      "title": "동양대 경기앵커사업단 늘봄 교육 연계 프로그램 참가자 전국 AI/로보틱스 대회 본선 진출 쾌거",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jWWRPdGFscXJIZXNmcUxGWWViSV8xV3RaT1B5YXVFT3Y2NnpmWXJKQ3hRVzdKOUJ4ZnBSSFZzcE9RM3JySnliRFlNQXZtMWh1ZDBFb3VXMVRBeWE1VGJBMFJfdjl2QkU4Ty15aQ?oc=5"
+    },
+    {
+      "title": "국방장관, 각군 대학 총장과 간담회...\"합동성 강화\"",
+      "publisher": "YTN",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzaVQ0Mm82YWJNV3daSF9sMDRGNHFvOWtqRG03OGREb1hZeGpha0RGQWpNRWoxMmpwSGRyOC0yd1Q1YjQtU2Q0QlhrYVd6b3Raa01kcTY1c0FtNUg1UXc?oc=5"
+    },
+    {
+      "title": "수능 직전 수상한 과외…리트 만점자 \"다 밝혀질 것\"",
+      "publisher": "SBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mRWJiR191enZMcXAwbkpBRk1DWjliRWpkNF84X2UwTC11Nk04a2Y4Ym1faWphc2dHd0ZyZDNwTGhzMXBRQWRZMDFWM0FFNDQtbzBBTWRlUmZhR3ZadnpiQlFYS3Nqa25HRnfSAWZBVV95cUxQVG5UNUpDNjlSYnd0RU9ERHhnNVQ3V0t6RzFGZzdBenlXRHdocmIxbHUtT1BJS0tSYmFzaFhHV3JuNWdGcDJadHUyc1dyR3ZXb1pNWDNVR2pOblBid3ZvLXdaSU1ZRXc?oc=5"
+    },
+    {
+      "title": "\"전동칫솔도 안 돼\" 강원교육청, 수능 전자기기 반입 차단 총력",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOcWU5Y0p1c2tjSFNHdWNnOUZoeFBWakpNdjFQZ090bGVTdUZiTzVnekNVdTgzU2FoLVRXV2ZaRHRmVmUwMXdxNE43MzlCZV9nbHgzRzBxTU1wZw?oc=5"
+    },
+    {
+      "title": "‘수능 한파’ 오는 중…낮 최고 8도, 오후부터 전국 대부분 비",
+      "publisher": "한겨레",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pUWF3NFhCN0k5V2xYUXhUQjk5U2hVN1ZfRGtvbS11ekpZTGlkMmotQUZpQjdnU21hMmRDOTg3aUFhWTFOdUJpYXNZaE4wU1l5QXdwR0pGSWR4VXk0QWJhQXlsYWxUNjJBaWYxQQ?oc=5"
+    },
+    {
+      "title": "“올해 1만명 넘겼다”…카카오, 전국민 AI 교육 나선 이유 [정지은의 테크킥]",
+      "publisher": "한국경제",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaUGFFNkktTVFoV081eVRCV1I5Sjd5VEdBYzRILVFFZDVPOUFyN19RSjM3SW1OdDNtQmNXUlFDd2tiMzIxbXM0YWNRUFJ1Nm13QTM1cDVVai1Udw?oc=5"
+    },
+    {
+      "title": "날씨마저 매서운 올해 수능… 전국 곳곳 영하권 '꽁꽁'",
+      "publisher": "한국일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tV3hKeTdfOU5xS2NncnNMMFVjOThaV2RmZ1hqQTZ0YmZrZ3p5b0F1ejZ6UlFMQTdUMWV6YlphT3dodG82bUF1N29tZEdiYkdPRC1VRFdYSmFPYzJUbG1fRjZpZklIQ2ZmZEJnSGdB0gFzQVVfeXFMTTE0b1RJSEVEU3UwYnlhcm03UTNiMTZva1N4Ry1QSHZyTGp6S2g1VmZPVXAyN2pCWUxteWpjZnI4SXRRWXgxcGx0cllFajU4OVV2OUFlY0ZYa21sNVN6WDVFa2JreG5HbTlCZ3dmcnNXdjdPZw?oc=5"
+    },
+    {
+      "title": "[수능 D-1] 인천교육청, 부정행위 예방 강화…막바지 점검",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261118081900065"
+    },
+    {
+      "title": "충남교육청, 수능 부정행위 차단에 감독관 143명 추가 투입",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261118072200063"
+    },
+    {
+      "title": "\"교육부 알바라도 하겠다\"…강성태, 수능 AI 커닝 막자며 직접 나섰다 [Oh!쎈 이슈]",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0ZjeXA0aG5VOENHeWJIWWNFY1lPazlBZGdDeXJPY0FZZ3RXS21MTWNTYnBqZU9McVZYRWJHRUExUmFvUmpKOFBYZ2JKcjhwZ3h1NmRLRHEzN2ZsbGN1QUtGY24xWXhTemZuTkp5UjhReVdGeVVueEV6bjg2a2pjMFpUenhyMVI1dkU2b21jYw?oc=5"
+    },
+    {
+      "title": "경북 상주 지진에 수능 시험장 점검···경북교육청 “피해 없어”",
+      "publisher": "MBC",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lSmFJUnpvS2gtenc1Q3NxM1NWTjdSLXFjLWNxQzYzY1IyTDh5UXhJRkxWZW9EX3hUOW8wYVE0NExrNUt5WUpHTUpIa0k?oc=5"
+    },
+    {
+      "title": "여야, '수능 AI 부정행위' 우려에 처벌강화 등 법안 앞다퉈 발의",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DUFUxNUNmaEtUV2tNckZXZDNJUEpuWXlVLXF5cE9UbGhhRG4xUEZxUWNJb1FORVNYM1Rwai16cDFkb3Nmdkt2bFV6ZWdoa3pGUVljYklMeWU0Z3PSAWBBVV95cUxNaFZtX1h1dkozVUpBajNNVVBGSWRsOGEwNldmRlZQRlQ1TVk1LTRYaFRLaGlFajFnMmNpOUJ0U3J4MndVeVlXeE5WS3JZUVNLMmdtZVlZRmVwQkIwN3JzWXQ?oc=5"
+    },
+    {
+      "title": "김문수 의원, ‘AI 안경’ 수능 부정행위 방지 법안 발의",
+      "publisher": "동아일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QeVM5bFoyLWM1Si04VXhaWC15amFQRkJ6RF9JYXhJUXlfYjhoWlU3bk5Xdmd4b2lSWDhabDFqUi1sMnQ4enA3T0NYZjhPU3YzQTdwQXJrcFRTcTB3RGthUWhqT1JaN3ZodDcxVzRTZk5kaGJnWUxj0gFmQVVfeXFMTUFYQlNWWnh3Z285Y0pnaUNYa3VjTmdPbklfRHpNX0tpVklmRlUxc21KbXdfY19BNnYwUzBvQVlId1JtWXdOU0t0TXdGRTdSZW4xSklvdk1sNlZLUjVvT2dJb0Y2bHhn?oc=5"
+    },
+    {
+      "title": "[단독]“LEET 만점자 지난해 수능시험지 보존해야, 풀이 흔적 확인해 부정행위 검증” 총리실 민원 제기",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZd2lPOVZzZExIdHJoN2NTcV80RW00VjhIQXZoRTRVeE5ZRG00VWNQSFh1SVVYVDR3bTVzcTB0N3d3akM1a2Zaa0NwVV9PZUxJTkplMk9wbERtUdIBX0FVX3lxTE9BVWlxMHJOdTZtRzVHVzRsSXhEOTR2aFpnUWtuZVgxSnphTnppMlRyR3pwWjNzWnotdjNqbGNvOHh2SWVaV1hxVkxlQzl0ZnpjRTkteUVIMHhVaGVUNUQ0?oc=5"
+    },
+    {
+      "title": "대학 총학생회들, AI 부정 규탄…공정성 조치 즉각 시행 촉구",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.chosun.com/national/national_general/2026/11/17/QU3GDBYJTFG7HJLXRBKSTUWCZE/"
+    },
+    {
+      "title": "“수험생 눈에 답이 크게 보이길”..강미애 세종교육감 수능 응원 메시지",
+      "publisher": "에듀프레스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUZXBGNEdfWUVnS0t2cTRyYXFGanhBRExQY0ZCRTU3S0hkUF8xa3RHUUx6S2tjX2loemlIUTFfLW1JSWJtZ1ZvU0xRYzBleXdZSVdJblp4V1Ayb0s4RV9qNW9JSU55ei1q?oc=5"
+    },
+    {
+      "title": "전북교육감 보니 ‘서울의 봄’의 전두환이 떠오른다…SNS 게시한 교사노조 위원장 송치",
+      "publisher": "서울신문",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41YzNEZHJwYWl5cWx2ellQSlJITGYyNFlTSk85WnZ2WkoyNm5aMFZHQ2tLNEZjdFBOLUtqLTJQSk11TkdZaGZaVllSazhPNzdKaXJGVE1zRmllcjBYamZ4VHZTYVVudGU0YzczOVNSRQ?oc=5"
+    },
+    {
+      "title": "“대책 없이 강행하면 더 혼란”…정부 선긋기에도 ‘수능 연기론’ 확산",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtMjhVVGhTdlpva24zSF9jMDdKV2xpTFRuUEx0YmVtZ1VlQ2hRZnJrUFdQZkpTUXRKLWV1aEJZSGVueVpKWEowbUFzdUtnSXlsMDV3bnFCTi12cGF4Mm5j0gFfQVVfeXFMUC0yOFVUaFN2Wm9rbjNIX2MwN0pXbGlMVG5QTHRiZW1nVWVDaFFmcmtQV1BmSlNRdEotZXVoQllIZW55WkpYSjBtQXN1S2dJeWwwNXducUJOLXZwYXgybmM?oc=5"
+    },
+    {
+      "title": "'수능D-1' 당정 협의‥한 총리 \"AI부정, 엄정 대응\"·여당 \"입법 지원\"",
+      "publisher": "MBC",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FeGZaUUZNV1dvRjRKQ3BCWGQ0dTJ0T29XWEpZYVBqeWNRNGZHTkFoU2ttakpTTzA3WGpWbEZuMElJYjB2V2RraFd2anR6b3g1RWtPb0tkcEpMYmY1eEl5SDA4MFh2Sm5SWmNMRWFpZWR0RHJ1WjRfdNIBeEFVX3lxTE94eTFRdXFzNk1qUGhjWndQckNURXBDY1p0b0JJMjZmLTJCR2x5NXJCbmFBWHlwRFphOHVvMFNjbV9EM2lJVm9Zal9mUDd2YjlaM1FQUEwzczJCT2lFOFR3ZlBhdDZobEtabTZGMUduN3lrQVVkbWVXMQ?oc=5"
+    },
+    {
+      "title": "수능일 아침 전국민에 재난문자…차단하면 된다고? “거절 못 한다”",
+      "publisher": "서울신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUFrVG5Xd2RCMFVraVlGdHhHYzdqR0htaTVzYnJhaWVvNVlQWXFtelFLWmduZ1FoZzF1TG1iRDhwT3RNUzBjNGkzNlVjMEUxcFJXalpTMlpVVDBZUXBaYkJVX2Rkb2ZjOE90d2lPOHRBNFNHZ1hMdjJJYTJQMWxtZldIcw?oc=5"
+    },
+    {
+      "title": "수능 부정행위 불거질 때마다 땜질식 대응으로 일관···“AI 시대 맞게 관리감독 체계 개편해야”",
+      "publisher": "경향신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pUFAxeFJwalhsREdfT2FMVXFISVNWbFFaa05zWkNKbjFleTFha0dsVXZOT0hTUkl5V1htSGVvMDB4VEhNSDNSaVN4emxEcXJ1bTJxYWFROEU4QdIBX0FVX3lxTE9vWVhpWG9FeEtGNk0yOFVTNm9FLWdSbDZjZ0JneG92SlMxSGk0c29lYkxPZ2hDZ2lsYkFCa3dOU0dmR2hqVnJiZWQ5SlEtaWFGN293UFVYVmtUZEJKZk84?oc=5"
+    },
+    {
+      "title": "전국 대학 총학들 “악착같이 노력할 권리 지켜야…수능 등 공정한 시험 환경 조성하라”",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UUt4LWFfLWlJU1d1Nld3b3d1QWx1U29mcmlZX2ZURGJjZndxYjFwLWdhUVdxU0RTOVZCUVBrLU1lQWJzTDlTb2RoVHpxR01OM2pydUdfRlp4d9IBX0FVX3lxTE1HVWY2M0NBWUVsNG9WVGZaMnVoeVNxWjFkd3JVaW8xSEFyR0pIMjBtUTdXUEhTcGUwSkVDN1NtVVl1WUxFUXM3d1VlZ1ZxVVk0NWgzT211OFZUSVdvSXhv?oc=5"
+    },
+    {
+      "title": "수능 D-3 'AI' 원천차단...전국 고사장 '초비상' 정부 대응은? [시사정각]",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9memtOak9iS3lrRUFFYXdvV1drc0VuSF9UNVd3TDMtbUxQajZGcVEyR19udFdVWU5veU1NZEFhU1lzdWxvR0R2QkotOHJEMGxnR01DMkNpd1dDZmpNOUE?oc=5"
+    },
+    {
+      "title": "대구한의대 세계 3대 MOOC 플랫폼 동시 진출..K-MEDI 교육 세계로",
+      "publisher": "베리타스알파",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=637744"
+    },
+    {
+      "title": "교육부 장관 '언행' 논란‥\"믿음 깨져\" 냉소",
+      "publisher": "MBC",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LRGZfWmh3Y3NoLXZkeVJnbV9vMEtiT2tpUHNVNmZZMkx0Y2xyQ3VabU4zdzRJc3ROekdOTnpEM0dmS1JXUC1xWHAtSmZQaWFFS2M1bmF1N3Y2VUlKWWtZYnN2TjRpcVpSVG1fTElLU3lyck5VY0xzM1Rn0gF6QVVfeXFMTWg5cWppOVVwcjRHNGt3TGpUTGFzSnpkVjlaTS1JU1ZGTUZpSHQ3WGZfc2U5aFA4X2VXSGZuWEREZ191QUZVcUE2NG1jbkdnZ1lKREtWWUI2ZkpjSmcwOVliZE5HekRodGJkZXZpWXpIbkxQaXdKVG5sNlE?oc=5"
+    },
+    {
+      "title": "[기업] 삼성전자, 청소년 AI 교육에 '갤럭시 XR' 체험 도입",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiVVZzTEJpaVVONTNub2ZBNU5tLUw4em1VZThaV1hqYWFKdDR4b21Jb3hMNjA0MjU3QnRFbWNRMFBpazFfbXNLVko5ZzliRUJuYjB4WUV3VjNKekZwZnc?oc=5"
+    },
+    {
+      "title": "“AI 부정행위 막아라”…교육청마다 감독 비상",
+      "publisher": "KBS",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Vb3FneGRwQklINFN6RV9rMWNPMjVYWFRiWkM2UjRKaUJCazNTbkUybUt5QVVFTUZieDVuWmFkNnpUM0VhdXAySnhaeWsxMVB4Q0xIVmRWa2J4d1FCcUpraEpaSnVZdw?oc=5"
+    },
+    {
+      "title": "충북교육청, 수능 긴급대응체제 가동…\"부정행위 철저히 차단\"",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ubmc0Ykw5NFpYYi1VUlBnY1Jac2h5SkZoS0JNbVUxN3hGZ2xadDhvR1VUNm1hZkJVdzZicFF4UzJHRlRkQzFuQ1cwSHpiSVU1Y3VKVTkxU184NWfSAWBBVV95cUxQTmtlQ0dNYXdkZERrN2VCMjViUlF1WFhpX2M2eUQzWHAwOFlOSTdCTXllb1kxRExrYXMxMEtNb3RRTk9WVUNhNUd5VjFyb25iNUdDckVDNU1lN3lsaTUtd0U?oc=5"
+    },
+    {
+      "title": "현우진→정승제, 수능 공정성 한목소리..교육부, 혼란 방지·부정행위 차단 총력 [Oh!쎈 이슈]",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVBoQlRaUjVjMzZjLUVSVUtjQVJ6VUNRQjF3Y2lfcVJvSXpWVXFkaGpDQWF1bE1rNERTdmE3bDZ3WlZ3YWVUVXNWZVFwdEJ2Rk82ZVdCSWVKWFdHMzRyb1dzb0pFeVpRWUNaSkZOZm16LWh3RF9aV1FMemNhVmtpcWVwUEN4TkZza185OGNkVQ?oc=5"
+    },
+    {
+      "title": "[사설] 강화된 ‘AI 커닝’ 대책 내놓은 정부, 철저히 시행하길",
+      "publisher": "한겨레",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.hani.co.kr/arti/opinion/editorial/1287799.html"
+    },
+    {
+      "title": "AI 시대, 교육이 남길 숭고하고 위대한 유산은 무엇인가?[특별기고]",
+      "publisher": "한국대학신문",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=600698"
+    },
+    {
+      "title": "AI 시대, 기술보다 중요한 것은 문제해결 역량이다 [수요논단]",
+      "publisher": "한국대학신문",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=600635"
+    },
+    {
+      "title": "‘AI 시대’ 대학의 변화, 교수에서부터 시작돼야[기자수첩]",
+      "publisher": "한국대학신문",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=600569"
+    },
+    {
+      "title": "[사설] “단추 구멍 막아라”, 결국 요행에 맡기는 수능 커닝 대책",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.chosun.com/opinion/editorial/2026/11/18/UYV57UIMVJGHTAXWEJNCZXCSDU/"
+    },
+    {
+      "title": "[특별기고] AI와 반칙으로 얻을 수 없는 수험생들의 정직한 시간",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeXdlaG1qOUN2VDZqTjRDNk1iRmZpRk1CaXpkYnl0RjRmMngtbVFXNElyb1EtSmtHN2V1aW1xWWRmaXduOFFZX2kzeE5iVk96YkJKRXQwVXM?oc=5"
+    },
+    {
+      "title": "[사설] 수능 첨단 부정행위, 완벽 차단 않으면 후폭풍 감당 못한다",
+      "publisher": "한국일보",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHZzcxWFVCbUdJWHI4NVFHX014RHBuRnIyVnc4Zm5Jb3RhQzB6VVNOZEVGTDVMUmYtQ0pObXotZ3J3czd2RDdrX0d5anJLa2NiZm04NU51eXRHQ2xTQjdPdnBKc3RfcW1vZGM5OXRqc0NLVnfSAXNBVV95cUxQR2c3MVhVQm1HSVhyODVRR19NeERwbkZyMlZ3OGZuSW90YUMwelVTTmRFRkw1TFJmLUNKTm16LWdyd3M3dkQ3a19HeWpyS2tjYmZtODVOdXl0R0NsU0I3T3ZwSnN0X3Ftb2RjOTl0anNDS1Z3?oc=5"
+    },
+    {
+      "title": "[사설] 정부 뒷북 대책… 수능 부정행위 발본색원 믿을 수 있겠나",
+      "publisher": "서울신문",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRWZMbEg3TkwwRXFMQUVIeGFxYWYya3lGd2JsOFNQTjRRV3VVTUFUSDVDM2xPNnpBWklxWFVOT2F4bDkxclFnT1dCUERsLVZOZVR6V01weENYY0duN09zVG1kdzd3b0dxRm9oS1A0YnZVVFA3SVFqRU5ZMXNHR0RmN0Z3?oc=5"
+    },
+    {
+      "title": "[사설]수능 이틀 전 급조한 부정행위 대책, 혼란 없도록 철저 준비해야",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VNXRPWGJxQ01ZUWdVVkhDeDRqbDNiMFBaWjJHVHU3Y29hbW9FbklfVkJ5bVh4Z2V6R0pJVnFvb2ZuQTEwd2E4YjlRVWJaNEVkSFM2MmE4X1JBUdIBX0FVX3lxTE1GV1ppR3JUTDM0VE5BNmNoOHBZaXJzeFI4cjByUWlwbjUwVVliWlk3ZjE0dUJzZmUtOXpsYkxxTXhjTU96a041dnh1ZFlsWUxtb2xDTWtLSEFoOHh3MGxF?oc=5"
+    },
+    {
+      "title": "오락가락하다 결국 수능 감독관에 책임 떠넘긴 AI 커닝 대책 [사설]",
+      "publisher": "매일경제",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zcXg1Z1pXRlFGV2NtaW5wZEp6bllTQ1BITV9ObnNPOHpiQmlCRE1PZTZETi1pMmJST3puOG1YRWk0SU9ZWHJVaXotOUpYZVRjRHc2NkdjOA?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "date": "2026-11-21",
+  "generated_at": "2026-11-21T15:58:08.9730953+09:00",
+  "total": 200,
+  "items": [
+    {
+      "title": "교육부 “수능 전자기기 부정행위 111건”… 위급재난문자로 54건 적발",
+      "publisher": "한국대학신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 18,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601086"
+    },
+    {
+      "title": "수능 끝났지만 공정성 논란 계속⋯ 수험생 연대, 교육부 장관 사퇴 촉구",
+      "publisher": "국민일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 7,
+      "url": "https://www.kmib.co.kr/article/20261121500113"
+    },
+    {
+      "title": "전남광주교육청, 28일 중등교사 임용시험 때 전파탐지기 도입",
+      "publisher": "한겨레",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 6,
+      "url": "https://www.hani.co.kr/arti/area/honam/1288336.html"
+    },
+    {
+      "title": "33년 공정의 수능 뚫렸다…李 “국가시험제도 전면 개편”",
+      "publisher": "중앙일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 8,
+      "url": "https://www.joongang.co.kr/article/25480519"
+    },
+    {
+      "title": "[단독] 작년 수능 ‘AI 커닝’ 잡는다⋯ 정부, 시험지 전체 보관 지시",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 7,
+      "url": "https://www.kmib.co.kr/article/20261119502179"
+    },
+    {
+      "title": "[속보] 서울경찰, 수능부정 2건 넘겨받아…\"신발과 의복에 폰 숨겨\"",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 5,
+      "url": "https://www.yna.co.kr/view/AKR20261120138000004"
+    },
+    {
+      "title": "\"이런 시험이라면 차라리\"…수능 창시자 뜻밖 고백 보니",
+      "publisher": "SBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 5,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008856746"
+    },
+    {
+      "title": "대학 논술고사도 ‘AI 커닝’ 우려…교육부, 대학에 부정행위 제재 강화 주문",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 8,
+      "url": "https://biz.chosun.com/topics/topics_social/2026/11/20/6B2TPET5ENGETM2YIRPNKZU5FA/"
+    },
+    {
+      "title": "[2027수능] 대통령 국가시험 개편주문 과연 실효성 있을까.. '신뢰 잃은' 교육부 '뒷방' 국교위 '주체부터 문제'",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=638432"
+    },
+    {
+      "title": "[2027수능] '기한 없는' AI커닝 사후검증..'대책 실패 이어 수습까지 갈팡질팡' 교육부 폐지론 재점화",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=638386"
+    },
+    {
+      "title": "AI가 3분 만에 만점 받는 수능...\"대입제도 바꿔야\"",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.ytn.co.kr/_ln/0103_202611201751437373"
+    },
+    {
+      "title": "‘집·승강기 갇힌 수험생 구조’···수능 당일 전국서 소방활동 116건",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.khan.co.kr/article/202611201423001/amp"
+    },
+    {
+      "title": "재난문자 피하는 ‘탈옥’ 있었을 수도? 수능 부정행위 98건 적발",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261119502515"
+    },
+    {
+      "title": "“킬러문항 철저히 배제⋯ 영어 1등급 비율 안정적 달성 예상”",
+      "publisher": "국민일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261119502170"
+    },
+    {
+      "title": "부정행위 의혹 ‘리트 만점자’ 검증 불참⋯ 비극으로 막내려",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.kmib.co.kr/article/20261119502177"
+    },
+    {
+      "title": "[속보] 李대통령 \"수능 부정 신고포상금 건당 최소 1억원\"",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://www.hankyung.com/article/2026112114257"
+    },
+    {
+      "title": "대학 '논술·면접' 시작…\"앞치마·귀 보이게\" 새 지침 발표",
+      "publisher": "SBS",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008856886"
+    },
+    {
+      "title": "엄포에도 98명 적발⋯ 이게 다일까",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261119502201"
+    },
+    {
+      "title": "잇단 '커닝 의혹'에 뿔났다…\"합격자 발표 미뤄\" 집회 예고",
+      "publisher": "SBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008856139"
+    },
+    {
+      "title": "수험생·학부모 긴장⋯ 종일 어수선, 감독관도 부정행위 신고 부담 진땀",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261119502181"
+    },
+    {
+      "title": "부산시의회, 부산시·교육청 예산안 심의 착수…험로 예고",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KS0tiaHNKQ1dHWm1DempHNGVmcTFaVFNZQ3ZiNUpCN2ZCV0JRSUE5RVVIenJLRlgxQjBjV2ZHMmNYSjJkeG9zd3FHY3gtWF9hQlpheHNieWlxQnfSAWBBVV95cUxOdWU0SzR3QmRPOXpXYXktaG1pSnhQT1p6eU0zUGlZV1hYSzQ0TTdVc01Dek1nZHVYRTY4VTVNWnJwQ0hTa0p2Tnc4ME5uTFpybC04YTFkT2NSMnhQV0EwdlE?oc=5"
+    },
+    {
+      "title": "“속옷 금속까지 신경 썼죠“…‘AI 커닝’ 공포, 대학 논술까지 덮쳤다",
+      "publisher": "동아일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Society/article/all/20261121/135064843/1"
+    },
+    {
+      "title": "2027 수능 국어·영어 변별력 하락…수학은 상대적 상승",
+      "publisher": "한국대학신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601067"
+    },
+    {
+      "title": "출소 반년 만에 수능 1등급?…이진우 3년 전 성적 '미스터리'",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.hankyung.com/article/2026112113507"
+    },
+    {
+      "title": "[뉴스분석]수능 끝났지만 ‘AI 위기’ 계속…대입·진상규명·시험개편까지 ‘첩첩산중’",
+      "publisher": "경향신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WX0JLZW1yYWk4Z2xPYnVxSTVuRldLYzJrNkQ5VHFmdi1yakFuSUlNaVNvVW5adFZOODY5MFdvUS11SDZLRnR4OHVGVV96a0pTQ2JPaTNTTklXQdIBX0FVX3lxTE9uZmItSU9nYmMzOFhuYjVZN2RsNktjLTUxOUZYbUNac19JY3FzMDl4SzRDbkpPYzRHSjROM3g3QzZOY1Y1Y2ozbUx2R2NrWXJkRDR6VEtJZ1ItaDZjMjcw?oc=5"
+    },
+    {
+      "title": "이번 주말부터 주요 대학들 논술 실시... ‘AI 부정행위’ 대응 총력",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOU5qQzduVE9jNGFmaXJHSFFxY3Y3a2xheHBPMlI0T2FMTlJiTTctZXpnN2dXTUstT3hSV2dNYmVzSlc1b0MwUDdacFp0Y2piV01yWEw4VHpMWWZqMzV3QVpfc3VIamRWSVVYRkI5Yzl2SWFlaUZwTTg3eFF2a0Fnb2Z4eDdNMzg?oc=5"
+    },
+    {
+      "title": "지우개 모자라자 \"내 책임\" 결단…수능 시험장 구한 교장의 대처 [지금이뉴스]",
+      "publisher": "YTN",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16dW5VdGhYeUtGRFZaQ212NXF4ZlNJMG9TcE9NNFVLNVF0b0RPRkFCWFVXMUtHd3pfWmRXUFQ4YUFFZGNYTGZnOUFfMThjZmxfX0JsQl9tSE11cnRidDVtT0VmRUFvUmg3Y2FtSGZfZGFUMmd1UUE?oc=5"
+    },
+    {
+      "title": "충남교육청, 수능 감독관 민원·고소 대응 법률 지원",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MODdYYWthcjh2M2YxMTdlUVZXaFBaSVdIaUNNa0J1YVYtMmIzWkg4VUJTWHJjRlVaRnVpZ0pHYndvcTRuc0hkLUxvMVQwR2MxeFpqekcxaXdjM2PSAWBBVV95cUxPYVBmMEdfTFdsR01WSk5ZXzZrVlhDWEp0VGU0TTBtYUVIal9XWXFrZ0l2Ry1SNWJmUXY4di1zeGl1V1JISmpadXBWdUVwNmVKamtaQUVEM19rTDRvMXA2TWI?oc=5"
+    },
+    {
+      "title": "서울대 경영 287점·주요 6개 의대 298점…수능 가채점으로 본 정시 합격선",
+      "publisher": "서울신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNDdtT0FJeW1JaXRZZU1haFp6UW96eE05TXpJRE9HMW9heE9rcm1veUljZVNmdFJKQUhSYWU1NW5Ealpzb09vc3Nab2NaaHRCMnk2cU5wQkZUN2JaYWJ6UUllT0VzMG8zcS1XWlRpejlCRXNzLWpqeDA5eEpHQms4LWhkSQ?oc=5"
+    },
+    {
+      "title": "[2027수능] ‘최상위까지 번진 역대급 사탐런’ 탐구 지형 대지진.. 사탐 '1등급컷 상승' 과탐 '대혈투'",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=638398"
+    },
+    {
+      "title": "[2027논술면접 최종체크] 이번 주말 경희대 논술 어떻게 나올까.. 사회계 '수리논술 폐지' 2문항 체제",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=638339"
+    },
+    {
+      "title": "800종 국가시험 개편…수능 커닝 '처벌 5년'",
+      "publisher": "매일경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LZ1dxY09tcFdQeVN5clF0U2drak11VzNtR3BUVlJuM2xqcjg3VTV1RERsNERmWEozcWdJTTNRY1BLckJEMEhrTVZNWGJBN0xXYm1aSGdB?oc=5"
+    },
+    {
+      "title": "미트 수석, AI부정 의혹 부인⋯“6년 전부터 합격권 성적”",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261120500352"
+    },
+    {
+      "title": "[2026 혁신대학을 가다/울산대학교] 전공 탐색부터 트랙 조합까지… 학생 선택권 넓힌 학사 개편",
+      "publisher": "한국대학신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=600920"
+    },
+    {
+      "title": "[단독] ‘수시체제’ 고입잣대, 2027 서울대 수시 1단계(일반/기균).. 대원외고 45명 ‘최다’ 하나(31명) 충남삼성(29명) 한민(27명) 명덕외(26명) 톱5",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=638435"
+    },
+    {
+      "title": "韓 총리 “현장서 적발 안 된 부정행위도 끝까지 찾을 것”… 의심 신호 분석 착수",
+      "publisher": "한국대학신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601115"
+    },
+    {
+      "title": "수능 끝나자 최교진 교육부 장관 퇴진론 급부상 [앵커리포트]",
+      "publisher": "YTN",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GZ1BXcGdNRWxkbHZmYWdVWXZrN01mSlpITE9HbVpreXZJM2FtaUdFdDFlUU9PU1dURVdtZEtOYXI4M0NGZV9IZ1EybEVMYkRXMUtiblFRTU9JYWxhbVE?oc=5"
+    },
+    {
+      "title": "교육부, 부정행위 최종 집계 결과 오늘 발표",
+      "publisher": "YTN",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13YzlXM0R6Ukt0bVhUMFpKTTkxNnRkT3Z4MEdpT2ZWZHZGOEV2OTdvY2psTlJNZVVMY3RERExISk92U3JYY3RicklYN1prYXpJYzVJN1RGc24tTlVYaFE?oc=5"
+    },
+    {
+      "title": "전북교육청, '수능 학생' 생활지도 강화…유해시설 점검·상담",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTlBFMlUyWUM2MDg2bTBwTXh2R040cjhNUlc1anRuRGZ5VHg3RTJGWnR5akhkY09MX0prYk1NZm5VSHBfNlkwNVowRWtsQ2JTYk9LdENhYjhjbnPSAWBBVV95cUxQbGZZdTNnR2hObko0cnJ4RGxXc1FoeUJuZGV6SEVlSi1mYmFXUGNwQmdfMUNnYW56TFg5clMtamZydjd2S2JPY0dDOEZMQVBvZjhYMWd4bERfZ2FfcnBzUUs?oc=5"
+    },
+    {
+      "title": "교사 240명 빅테크 AI 배운다…교육부, MS·구글·AWS와 공동연수",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeVRQWWM0MDd0VkFSX3hxOTIxU0J6NjdzQ0d2akNFNkNpS2F1aV95T2dOSWRQTHRBRkdfUlV0aUF2LU1OSk9aQjNfeE8yVE9icXdkRE05THl1Yzg3bnQxT2NMQlY3WWFJbGo4VGZjY2JwU0M1TEV0dy0tWjYwSWJtZWZQc2Q3T1ViZ0HSAZ4BQVVfeXFMTmdZN0YtczVkWnhDanNjRzRtOHhvckprRzFjNnQ0TnBPdmNTOXhZT2ZrckgtNTZYeXRjYnFMUG5JdHdMSWZ4WFZxQlVmTUlTZHRQc2wyZmZaWnJhb2ZBRlc2aDBRMkt3all0YmxuOTBOZmgtMlBfZkZVWGU2Wk5pZ3pfS1VuNmFuelMzZ2FsZ3BIem1BbHpwMUNjYlBLTXc?oc=5"
+    },
+    {
+      "title": "\"입시, '공정' 중요한데...\" 교육부 향한 싸늘한 시선 [이슈톺]",
+      "publisher": "YTN",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mYmRxT1l4NVhmMFZfRUZlcEZaYnRDREZJeHNoU241VUVwa0s0X2xPaUFWb25BZHhNWG5tQ0JmSE9SN18tTDJYdFp4WGlpcXA0MV81M21OUjlkZnlWZlE?oc=5"
+    },
+    {
+      "title": "'재난 경보' 울린 수능날‥교육부 장관은 어디에?",
+      "publisher": "MBC",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsNEd2RzhIYV9fWFBDZ3dlWURDN2g4VHp5TUpFVXYzYmFGMERuNU9MVTBNb09SSU81Nldpb2dURkE0Y2w0cHlDcWYwZzh6bUMxTXljdG56NThSaXU2TE1qcWhqNGN2Y2hpbHN4MTBUMW1jb3plVkFrMlFn0gF6QVVfeXFMTWtvR05Qc1A3SnZWQkVFV2JObktEYVU5NWVuR0NFWkVyUmFKVXZnLVNHMG9vTTNZRW9BR3N4Szlvdlg0RVhiT3RnckItYUI3VF9OLVVrcDhIZWNJNF82R3cyVlF0d0xXdzBXNUxjM0E2OGRROFAyajB2Rnc?oc=5"
+    },
+    {
+      "title": "올 수능 쉬워…SKY 의대 예상 합격선 298점",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://www.hankyung.com/article/2026112007401"
+    },
+    {
+      "title": "수능장 앞 멈춘 시계…고가 시계 선뜻 빌려준 경찰관",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6Q0lwTnNaLXlYN3lwMHZMVEZTd1YwZWhObXh0M19tVlhJYzEzYkJQQWVqYVAtUzQ3dDQtT1RSVXQ4ZEE2eENTTHMzUXhGd3VWelBFenlCUmNqeHNaQ1phd1lZeldtUFk?oc=5"
+    },
+    {
+      "title": "[충북소식] 충북교육청, 무심천서 '포유 마라톤 축제'",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261121035100064"
+    },
+    {
+      "title": "경남교육청, 고3 수시 대비 모의 면접 캠프…\"실전같은 경험\"",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261120121100052"
+    },
+    {
+      "title": "동국대 듀이카, 진학설명회 개최… 2028 대입 개편 편입학 전략 소개",
+      "publisher": "대학저널",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqWG5yTmktLXhZOU5xdmRtUThoWjFJOFhhWGt6VnlMeXJkSGh3VEF4dDhxNUZETFdaZ1J1V2tvZHVPdjExOEVvNHNWcklnUGQxWmZPc2VOTklLOXPSAWpBVV95cUxOdTlhZXpsN05SR3JxbWpGVXBwR0pzSWI1dWNLTUVIQnNWUlRtam1OUlpWWU1TOUNFclUzWFdoZklVRHVONDJoODU2OHhaNkRlVFRFM3JsSXotaHVZcF9fb1VyY0xwR0Rfa01B?oc=5"
+    },
+    {
+      "title": "‘리트 만점자’ 찢어진 수능 수험표 의미···“혼자 힘으로 친 마지막 시험?”",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GcFdIOFFsZmhaMWdTZ2ExTzVkdkNwZnNHNEJoeHB5aHp4UGNYUHVMZk9janVOVG1HRHNlWGVfbjdSMm51NlhyWUFKaFg0b05KZElrbzA5dGdENUMyaHc?oc=5"
+    },
+    {
+      "title": "수험생연대 “수능 부정 방지책 실효성 없고 불안 키워···최교진 장관 사퇴”",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14aFBNRnRhNWNfYWh2am9YcEhHWmJ0MWJ1eTVIc294b0pFMXloZllQb3FGRlA5eV8wMUMwZFFnNV9ZZ2NYTEc2Yk5BbEdXa2hVNVZ0Y2sxV0d2QdIBX0FVX3lxTE1yUnhJVXl1QVpKcjRjOWg2Sm4tUXNxaHpGeFQ3R1dSWTAzNVdlaEFMeDdsYVB2eWoxZnpFT0dfck9nZWdERF9tX3NvSjFRS3lQY2JuVEpHbEs1UjNSYjk4?oc=5"
+    },
+    {
+      "title": "AI 부정 논란에 논술 비상...대학마다 별도 대응지침",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hU0JUVDR4Uk8waFl0Q3dMWEN5SFFUZDZScHFwQ2dUY2tEZjEzMGhERy1hMDFaQXFKWFJSREE0T0t4TGZpOEFZWEhEaTZTcnUxSmVZS0tIQktJakVFR3c?oc=5"
+    },
+    {
+      "title": "수능 논란 몰랐다는 스님 '글쎄'...변호사가 짚은 결정적 이유 [Y녹취록]",
+      "publisher": "YTN",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sTHpZVXVBcTdHOVdQcU50WnJseDE0Y1pJVS1qR0RrYUpJWnBMSV9qcnVWVUJTTkZKcTgtN1ZCZDE0S0xFQVhWQ0tYYy1MWE52SWpraWZ5ZGRSeWU1SUE?oc=5"
+    },
+    {
+      "title": "[2026 사이버대특집/서울사이버대학교] 사이버대 중 7년 연속 신입생 수 1위… 사회 수요 맞춤 교육 제공",
+      "publisher": "한국대학신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=600865"
+    },
+    {
+      "title": "\"챗GPT도 2번이라는데\"…오답률 92.6% 수능 문제 '시끌'",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.hankyung.com/article/2026112111307"
+    },
+    {
+      "title": "“아프다더니 놀러다녀” 단톡방서 담임교사 비방한 학부모 무죄",
+      "publisher": "동아일보",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Society/article/all/20261121/135064343/1"
+    },
+    {
+      "title": "\"진짜 재앙\"…수능 경보음에 군인들 '투폰' 줄줄이 걸렸다",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.hankyung.com/article/2026112113407"
+    },
+    {
+      "title": "[르포] 대학 논술시험도 AI발 혼란…진동 울려 금속탐지기 조사도(종합)",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261121022351004"
+    },
+    {
+      "title": "최태원 “한일 기업·대학, AI 인재 함께 키우자”",
+      "publisher": "매일경제",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FeGtkdWttekp6N3ZUeG5QU1VybHJmenhIY1lJN1hfX19ZcU5uQVd0elhmY08yMmtsNE1JYlIzVWdTaFFrTkVZeDRjQ3pYaVowUHc?oc=5"
+    },
+    {
+      "title": "최태원 “AI 시대, 대학 시험·학위·운영 방식부터 다시 설계해야”",
+      "publisher": "매일경제",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZeGk5RFpXNkVHc1d2eEJ6bVowbXpXY28yenptTkZvdEpvYVFETmRIS2JNM251aTljdXd3dm5QbXY3N1VWWUE?oc=5"
+    },
+    {
+      "title": "국어 7→2등급… ‘리트 만점자’ 3년 전 수능에도 물음표",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.chosun.com/national/national_general/2026/11/21/UWST2HRTEVBR5KCEI7I45KWCKE/"
+    },
+    {
+      "title": "수험생 43% “올해 수능, 약간 어려웠어”",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.chosun.com/national/education/2026/11/21/3UZ7EPGRDBDDFOW6ITYY5GVCCU/"
+    },
+    {
+      "title": "[취재수첩] 수능 개편 계기로 삼아야 할 'AI 커닝' 사태",
+      "publisher": "한국경제",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.hankyung.com/article/2026112007461"
+    },
+    {
+      "title": "[사설] AI 커닝에 흔들린 국가시험, 근본부터 바꿔야",
+      "publisher": "중앙일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SanY2NkppY0xlblY5Q3pjczcyblk5MzctT0g2eUZFWE0tZDJGTDNTM0M3VFJqZUNqckFEODRJdWZMVlMta2RjbFNTM2podXk1b0lHUnBR?oc=5"
+    },
+    {
+      "title": "[사설] 수험생·감독관 희생으로 겨우 넘긴 수능… 교육장관 경질이 마땅",
+      "publisher": "한국일보",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.hankookilbo.com/news/article/amp/A2026112014400004169"
+    },
+    {
+      "title": "[시시각각] ‘AI 부정행위’ 파문…이번 수능 어땠나?",
+      "publisher": "KBS",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8717587"
+    },
+    {
+      "title": "\"머리 넘기고 앞치마 입으세요\"…대학 논술시험장 '진풍경'",
+      "publisher": "한국경제",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.hankyung.com/article/2026112112057"
+    },
+    {
+      "title": "[사설] 정부 실패 속 치른 수능, 무능·무책임 교육장관 책임져야",
+      "publisher": "중앙일보",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sdU5uVnVVdVRSZEJ1cjZhcmQ4RFZrM2FJMUIwVFVrc1liWW56aFlLZldaYXhVTlhaNy04dzRBdktGcG56YzlDZWV3VWtNTXVDTjVwSl9R?oc=5"
+    },
+    {
+      "title": "[최민우의 시시각각]AI 커닝이 건넨 선물",
+      "publisher": "중앙일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uN1AtQ1plXzZQdldHYUlWd3RqZWJfNzU5SDhjUEhKVVlzMXktX0ZZdkMtVGJBd1h0Vi0xVGE2ZThKNTUzMGJON09LMEJDeHVycGhmSWhR?oc=5"
+    },
+    {
+      "title": "[사설] 혼란과 불안의 연속...다시 있어선 안 될 수능 관리 실패",
+      "publisher": "한국일보",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoSFh0OVJZbS1FUzE4STBQZWs3eXZQbkhxXzdYSGM5Y0cyNG5TcmJKZWVqRllEcEUxZ0VnWnEwTGI2UkdzZWFvOVZ0N3kzbXkxWkhOTzBrX25Jd25wc1ZlUnVBZjdYVXptSUloMTBR0gFzQVVfeXFMUGYyVUpnRnFzMGM4TUxRQTRzM3NpUVQ4d3Jsbk5tWFFGa1VDeWJiSFN4bE1PV3kxQVFDNWhlZ1hyU1NwWEZzUmhGM1BPdGZWeFlXaXpRYTFOLXhtbWcxNV93NlcwbVozRGtpUV9EX1hTWk5Jcw?oc=5"
+    },
+    {
+      "title": "[동아시론/이석재]AI에 흔들린 시험 공화국, 교육과 평가 다시 설계할 때",
+      "publisher": "동아일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12TlpzSTBDT0N4djQzVndOVGxYd3ZtUURuWVJiNnNiQU9zdWFteHdldU11SDl5TElPZGxrVUNiRHNicEVoYW43VGRNN1pEV2VwclI3bmx2OU9QWHdrWG1nWERrcVlZeWM3NldfMXhETFpnakcycFHSAWZBVV95cUxNbVNsazc1dm8zYzZNVzd5ODBYRlNqRFZjaDdZX0VlLTJPc2RYVV85cHRwR3FlN1BPYWlVNnZJdUI4U2xMNlhoT0xaT2FCY0Jpam4wWWRvRE1xdnhmZVg5dkJrUklLV3c?oc=5"
+    },
+    {
+      "title": "대혼란 속에 치른 수능, AI시대 부적합한 교육수장 [사설]",
+      "publisher": "매일경제",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wbTEyT3c5Q3h6WFB4ZG96T2pQaFlKakhvVDZSWDlCN09FMUVFcjVtN2stWTFVNVdUVmpwQ0VNZkE1TkZzRzYzd3o3QkR0ME9hRU00ZTlMVQ?oc=5"
+    }
+  ]
+}
