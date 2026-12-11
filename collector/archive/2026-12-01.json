@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T18:51:07.3848577+09:00",
+  "total": 211,
+  "items": [
+    {
+      "title": "중학교 흉기 난동 범인은 '스토킹 파면' 전 교육청 직원... 교사 1명 심정지",
+      "publisher": "한국일보",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 17,
+      "url": "https://www.hankookilbo.com/news/article/A2026113010450000493"
+    },
+    {
+      "title": "수능 부정행위 ‘10년 응시 정지’ 교육위 소위 통과… ‘소급 적용’은 쟁점",
+      "publisher": "한국대학신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 12,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601788"
+    },
+    {
+      "title": "\"수능 문제오류 없다\" … 평가원, 정답 확정",
+      "publisher": "매일경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 10,
+      "url": "https://www.mk.co.kr/news/society/12223065"
+    },
+    {
+      "title": "경찰 \"리트 만점자 고대 합격 수능시험지 폐기\"",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 9,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261130171308R8q"
+    },
+    {
+      "title": "[속보] 학교 가는 아들 옷에 녹음기 숨겨 담임교사 대화 녹음한 30대 엄마 ‘집유’",
+      "publisher": "서울신문",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 7,
+      "url": "https://www.seoul.co.kr/news/society/law/2026/12/01/20261201500082"
+    },
+    {
+      "title": "’리트 만점자’ 추정 남성, 복역 중 수능 교재 2권 교도소 반입",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 5,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261201130145LhW"
+    },
+    {
+      "title": "[박정훈의 입시공략집] 2027학년도 정시 지원을 위한 핵심 체크",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 5,
+      "url": "https://edu.chosun.com/site/data/html_dir/2026/12/01/2026120180030.html"
+    },
+    {
+      "title": "청주에 AI 바이오 영재학교 설립 본격",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://www.kmib.co.kr/article/20261201500618"
+    },
+    {
+      "title": "세종교육청 “학교 흉기난동 피해자 지원책·안전관리 대책 추진할 것”",
+      "publisher": "국민일보",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.kmib.co.kr/article/20261201501718"
+    },
+    {
+      "title": "안산시 한양대 ERICA 영재교육원 정식 출범⋯신입생 선발",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261201501130"
+    },
+    {
+      "title": "교육부，대입 정시 원서접수 '먹통' 방지대책 12월 발표",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yna.co.kr/view/AKR20261130120900530"
+    },
+    {
+      "title": "[단독] 경기도교육청, 하이러닝 내년 2월 종료…서ㆍ논술형 평가 시스템은 연말 중단",
+      "publisher": "에듀프레스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30694"
+    },
+    {
+      "title": "경희사이버대 2027학년도 1학기 신/편입생 모집.. 'AI/XR 교육모델 KHCU-NEXUS' 구축",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=640430"
+    },
+    {
+      "title": "인천시교육청, 2027학년도 직업계고 신입생 충원율 첫 100%",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.kmib.co.kr/article/20261201500580"
+    },
+    {
+      "title": "교육감협의회 “교부금 개편 반대…상생안도 본회의 부의해야”",
+      "publisher": "KBS",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qOWpXMjZJekE3REJNVTFYWDJjVHctaFBjaFFwelk5UkdGNkFCZVc1UEx4VGhwNDUxMVJhb1N6QXhuTlpNX1h0Znc5bjZqbVlxRHZjMFhPWjBrQlk?oc=5"
+    },
+    {
+      "title": "“흉기 난동범 오전 6시30분 침입”...세종교육감 “학교 금속탐지기 도입”",
+      "publisher": "중앙일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.joongang.co.kr/article/25483532"
+    },
+    {
+      "title": "윤석열 탄핵 결정문 ‘빈칸 채우기’ 자료 논란…부산 고교 전량 회수",
+      "publisher": "동아일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Society/article/all/20261201/135121741/1"
+    },
+    {
+      "title": "중등교원 임용시험서 부정행위 13건…\"AI 활용 적발 안돼\"",
+      "publisher": "SBS",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://m.news.sbs.co.kr/news/endPage.do?newsId=N1008870720&oaid=N1008846430&plink=ISSUE&cooper=SBSNEWSMOBEND"
+    },
+    {
+      "title": "교사노조 \"내신 부정행위 관리 지침, 기말고사 적용 중단해야\"",
+      "publisher": "SBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871744"
+    },
+    {
+      "title": "최은옥 교육부 장관대행 “세종 중학교 피습 재발 방지책 마련할 것”",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601775"
+    },
+    {
+      "title": "경남교육청, 지역교육업무협의회 종료…거점 공동학교 도입 검토",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiZFBodlJkWV9DVjVpYWVfNmJJcFhEQWU1TVhzU3Z3QWtvc1dDWEQ0dzc1YmFVMFVrOU9jdlB2Xzdma3gxOTNvMnliaXZWU2FhSHJGVXJYSmpSWGY0SmQ5Q9IBYEFVX3lxTFBiZFBodlJkWV9DVjVpYWVfNmJJcFhEQWU1TVhzU3Z3QWtvc1dDWEQ0dzc1YmFVMFVrOU9jdlB2Xzdma3gxOTNvMnliaXZWU2FhSHJGVXJYSmpSWGY0SmQ5Qw?oc=5"
+    },
+    {
+      "title": "인천교육청 부정행위 예방 지침에 교사들 \"실행 불가능\"",
+      "publisher": "SBS",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JTnVPbDV0Rm9QZUtlWkIzVHRMbTdpWERlZjJPblc4QmdwY090cXEyNWJyUU0talVPZG9JYVVkYTBHQ1F1ejV6WC1rS3pkNjZNa1dLUEh5cWZuTVpvUzJwZ2ctWGRiMXV6eGtz?oc=5"
+    },
+    {
+      "title": "[2027전공돋보기] 한양대 '첨단학과' 데이터사이언스학부 정시 정원내 나군 34명 모집.. 데이터과학/뇌과학 융합인재 양성",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=640413"
+    },
+    {
+      "title": "경북교육청, 2027년 학교지원센터 확대·AI 전환 전담 부서 신설 추진",
+      "publisher": "동아일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YY1VISnY2blRCVUliMWdDOC05OW9qZDZ3VlNiNDhLQ1AzUXlnMjVfTE5Ud2lteWlqanRXZmJBVFh3OVBpQUJXUWNKMnM0eVU4MHVFS1NWWE9uTC1DeHE4MFZrY2J5SXoxNWtVWUwyYTBlUQ?oc=5"
+    },
+    {
+      "title": "‘무엇’보다 ‘왜’를 묻다…교육부, 질문 중심 수업 우수사례 발표",
+      "publisher": "에듀프레스",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30691"
+    },
+    {
+      "title": "전남광주교육청, 기말고사 부정행위 방지 비상대응",
+      "publisher": "연합뉴스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261201160000054"
+    },
+    {
+      "title": "‘창원 어린이집 원생 학대 의혹’ 보육교사·원장 입건 조사",
+      "publisher": "동아일보",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XS29FOGo4TFlWY3RzWDItVFp1dHV4NUxSbGppUWhLUU0yQmx6cDI0THEwdkNNaDVGejZDRUVZel8wazhNMjhUbkJuNXJuR1JTLXRLZUtNUmZwVlF5NV9taG0zaVlXU05MUnpkX0VhWXg3cGdPOXfSAWZBVV95cUxQZlZVcE1pUmUzdEZJUUJNdlhJMXJqb0tQRVRxbUZPbGdyUEVBMkp1Wi1SVmRlT2xoYnFtOUpwWmJ5V1VxaWsyMnhCSk1NMGJHZVYyQnRuNXVzTGdpTnNTQktFYl8xNkE?oc=5"
+    },
+    {
+      "title": "[단독][2027정시] 덕성여대 약대 과탐 가산점 논란? .. 수능 끝나고 공개한 '깜깜이 가산점'",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=640277"
+    },
+    {
+      "title": "세종시 피습 교직원 결국 숨져…교육청 '뒤늦은 대책'",
+      "publisher": "연합뉴스",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42TDJJdUNpMUZCRmNGZC1CLTRjVVBsZWgwLVVUVGJra3hqVzhhV1lpTUNra3Y5TExDS2psdFl2UW9QbThoVXBleGJNdGY3emFwd1c0dlhuYkpYUzRSdjhCY9IBYEFVX3lxTE42TDJJdUNpMUZCRmNGZC1CLTRjVVBsZWgwLVVUVGJra3hqVzhhV1lpTUNra3Y5TExDS2psdFl2UW9QbThoVXBleGJNdGY3emFwd1c0dlhuYkpYUzRSdjhCYw?oc=5"
+    },
+    {
+      "title": "\"김일성 생일은 언제?\"…분당 초등학교 수업에 무슨 일이",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261201175207F0f"
+    },
+    {
+      "title": "'AI커닝 극복' 2028이후 시험체제 '정성평가 중심 면접' 급부상 .. 'MMI부터 이공특 심층다면면접까지' 다변화 불가피",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=640121"
+    },
+    {
+      "title": "'계산기 부정행위' 성균관대 부학생회장 당선인 사퇴",
+      "publisher": "한국경제",
+      "topic": "학교",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.hankyung.com/article/202612012422H"
+    },
+    {
+      "title": "교육부 ‘2030 청년자문단 3기’ 17명 선발… 19~39세 청년, 온라인 접수",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601780"
+    },
+    {
+      "title": "울산 학교 외부인 출입 '사전예약' 원칙 강화…교내외 순찰 늘려",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261201149600057"
+    },
+    {
+      "title": "충북도의회, 충북교육청 예산심사서 기금 과다 적립 등 지적",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IUkg2bkE3eUtGNXdrNWliX2IwOVB5dkRkdmxsU193QUx1S2hkeWVpc3dCREFtX190aEJfekJNMWx6d1BBLTRsX1VfazRrVjNMODNnWl9CWkcyclnSAWBBVV95cUxOWk9BaTFLNFFBWjFMRDNkenVoNUdsNWNNTEtCQzBYSUZIaHI1Vi1aaDYwM05jS1ItaWdjT1JkeTB6bmI0M3ZKVkc3Y04xamF3RDJrVFFHR2dTNUx4MEhaOXo?oc=5"
+    },
+    {
+      "title": "권순기 경남교육감 \"지방교육재정교부금 개편안 재검토해야\"",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKWktnQ3ZtUlM2SFQ1N2c3b3B2VEh3bTB2Sy1ZSHYtMjVqd1NqSzMxaGNMZGpReHFRQzBhcU5qd1hrX1A2MmVGdmJya01nb1p3cG1DQjZOc3ZMS0XSAWBBVV95cUxNX1lSaGFTOTRSeHY2ZWpxRDQya294TE5hdGFpZncycUlDSXdubFJFWEJmWVFVUEJqbzZVQ3gtUGVRVFFWUHZ2YkZNN3BfTk5yRDEyN0lVajJGLUY3a2g0Zko?oc=5"
+    },
+    {
+      "title": "‘대리수능’ 배현성·차강윤·박윤호, 돌이킬 수 없는 선택…엄지원 정체 ‘충격’",
+      "publisher": "매일경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uY0toU0pkREkwbGpVT0ZBV2hsdGZjN3lQMkhXMUROMXVMVlNGRXBHTXliSVBucF9PekhPVzhfSUxVYzVKTFQzeW5BaFlraC1wMldCek1WZDg?oc=5"
+    },
+    {
+      "title": "하천 수위 예측하는 AI… 대구소프트웨어마이스터고 전국대회 대회 대상",
+      "publisher": "한국일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.hankookilbo.com/news/article/A2026120109350002711"
+    },
+    {
+      "title": "인천 '학생성공버스', 정부혁신 왕중왕전 대상…교육청 공동 통학버스 첫 사례",
+      "publisher": "SBS",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BbnJoRGxSaklKN0xEcFhuNkpfRFZBUlRkb1hwYkFWdm1UZ3Z5cHlIT3BHZm5sNXZfTmx4MDBackxVVHF5V1I4WDNuQVdRVTI0Q0RHU2VtczlMaDhNYi1wWlBwSWlCNHh3d29r?oc=5"
+    },
+    {
+      "title": "제주교육청, 중3 학생에 '고교학점제 워크북' 배부",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1Z0J0YnNDVXJBcXN3ZnRSRkZ4TlZUSUNNQTRzYVczTUtPOUNCb1dnM05uVjhSRE5xZzFBZ29ESzFHek1VU2JuZnBUYVBXYlI0ODlZR21yVy1YVmPSAWBBVV95cUxPRUVxZTBrbmpFZjZCLWlVeUIzM2pKQXRGb0NUQ2t5RnpYcGJraHAzdlJpdkJfazNOdjFjVHlYQUg3UnpTaUFDR3pTc2tFaGR3bWhNeGd4Qm9GZFRDTFVrekk?oc=5"
+    },
+    {
+      "title": "[2027사이버대] ‘외국어 교육 1위’ 사이버한국외대.. '사이버대 최초' 전 교과 AI 다국어 자막 도입",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=640172"
+    },
+    {
+      "title": "수능 이후 고3 교육공백 없앤다… 서울시교육청, 전환기 교육과정 내실화",
+      "publisher": "에듀프레스",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30692"
+    },
+    {
+      "title": "인천시교육청, '미인가 국제학교' 로잔 대표 경찰에 고발",
+      "publisher": "한국경제",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.hankyung.com/article/202612012041i"
+    },
+    {
+      "title": "전남광주교육청, 작은학교 영화제 “작은학교, 세상을 담다”",
+      "publisher": "서울신문",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eGozZGpDWTJlSl9YYmN6WElncVhFYzhaQVgtZHQzN1E2S21QOWwyVXVMRndBSHM0cGhzX1lpQlU0MUlFMU5jbHB6VG5LNU9WZWUtdXZQaw?oc=5"
+    },
+    {
+      "title": "혜전대, 재정지원사업 통합 성과발표회 성료…지역과 함께 여는 상생혁신 모델 제시",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601779"
+    },
+    {
+      "title": "[단독] ‘AI 커닝사태 선제적 대응 이공특’.. 2028 KAIST GIST DGIST 정시 폐지 재조명",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wYlZfRG1jZzRhY0pYSFdQdl9Na1pGRWY1Q1dDYUtsMF83ejhpTElOWXIweU5LX1QwMUE3aXJJZm5weUdyYUJmUXBPTFBEWmFVeXJEa1dzUmUwb2hnWVVpVHN0cWQ0Uzd1LVBYZA?oc=5"
+    },
+    {
+      "title": "정부·지자체 대규모 투자로 제조업 혁신 이끈다…한국공학대, ‘제조창업공유공장’ 조성",
+      "publisher": "한국대학신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=601751"
+    },
+    {
+      "title": "국힘 이인선 \"학교 흉기 난동 재발 방지 대책 마련해야\"",
+      "publisher": "YTN",
+      "topic": "학교",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aSW9ERnBtU0dYdmhNbm5GX2hFZENob2UwUlJlUEhXNGd4cW1KeFBnc1pRSzBkNUF3LUVBNkZKTDkwOW5UTHV6TWxLcjlsWlgwSllNV1VQMU1sWXhVOGxrMkRxN2x3R01nYUp0dDdmcXBQb0dFY2c?oc=5"
+    },
+    {
+      "title": "'대리수능' 차강윤, 전교 1등의 치밀한 두뇌 플레이…극의 긴장감 쥐락펴락",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLUo3YjdfMV8yeHA2MWllWHVUY1ZHVURuUEpKWUdNYlh1bHJRSEQ5UWhsNFZFN3NnNG5uOHltN3ROSjJFU1l0YWg3bzdDekR1X01hSnVFM1JTeWxvVVpSOXpvd3VWdEJINldyclVaOFV2NlduSzhVU2Z0b3VPbU9FdDBLdjNxVDBWVngyWVZKMA?oc=5"
+    },
+    {
+      "title": "'공직선거법 위반' 전북도지사·교육감·기초단체장 등 6명 송치",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261201164900055"
+    },
+    {
+      "title": "천호성 전북교육감 '식사비 대납·허위사실 공표 혐의' 송치",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261201163700055"
+    },
+    {
+      "title": "전북교육청, 54개 사학법인 회계 운영 컨설팅…투명성 확보",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261201153900055"
+    },
+    {
+      "title": "\"구성원 외 학교개방 금지해야\"…커지는 학교안전 촉구 목소리",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261201150700063"
+    },
+    {
+      "title": "안민석 경기교육감, “폰프리와 RAS는 선택이 아닌 필수”",
+      "publisher": "서울신문",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V2hrMTZsWVVfdzNKczJzcWFRaHZVa0R6b3l2TVdZd2p1dEwtOVFDcDRUSnA1TTh6X1RwOTgwLWxTeFlLWGZwUFEyMjItY3RROGM3MlZFYw?oc=5"
+    },
+    {
+      "title": "서울교육청, 자녀 마음건강 위한 보호자 교육 콘텐츠 선봬",
+      "publisher": "조선일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlNGZTQ2ZibVh4TGVUM2s3am9SSzZoSFVmX1hHTmRPZnFELVpvVDZyU1BxUTQweXh1b2g2V19BbFJnSW5XR2ZUYzNkRzRaY0U0NGVBbUNITi1lZ1NpVU8zbGJOSTBmWU5uU0hJdnVxQVJxRUFBVGJGZ2lhNA?oc=5"
+    },
+    {
+      "title": "교부금 ‘상생안’ 낸 교육계, 정근식 서울교육감\"26년분 정산 안해주면 인건비도 못 담아\"",
+      "publisher": "YTN",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrYUJuNlN3ZjNCNWs3bUZyblV4Zjl0dGR2bjdJS2l6T0V0YV9oaUFGcXg1SkRSQk85cE1jYkU1NEhiNjNEaFNienpQZFlmY3VtLXJGQlhVMmJPdDIzVXJGM2NxdW80cVZBaFhLQ2NRTFltYUdYdGc?oc=5"
+    },
+    {
+      "title": "전국진로진학상담교사협의회-동국대 교육학과 교육 연구/교사 전문성 강화 협력.. '공동 연구/교육 프로그램 개발 추진'",
+      "publisher": "베리타스알파",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rV0FlTU1pNUJhWnJlRUlzcllKU0lsRlh3Q014MlhFZTlteUt3NndBMEJPbDI1cnFLaWlBc3l3SklHUEo3NVJvS090ME5peFI2ZndrZ0pjd3VXX3V2SzhMWG1ibkduc3lyX0tmRA?oc=5"
+    },
+    {
+      "title": "‘수능 창시자’의 충격 제언 “자격고사 안 되면 폐지해야”",
+      "publisher": "중앙일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KMXFwc2VGd0Z0WWtHd0FXX0gta3ZtVXRaVThid1JFM3U3ci0xOE1abnVVOXE5VWlvaU5KYy1hbDJkTk5KQTYtLTc5OC1RX2dIY1c3d3ZR?oc=5"
+    },
+    {
+      "title": "한림대-순천향대 지역 거점 사립대학 협력 네트워크 확대.. 'AI의료융합 인재 양성 협력'",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=640445"
+    },
+    {
+      "title": "전북대 총장 1순위 후보에 ‘법의학자’ 이호 교수⋯3차 투표서 1위",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.kmib.co.kr/article/20261201501917"
+    },
+    {
+      "title": "[문택주 칼럼] AI 교육, 교육청과 현장이 함께 풀어야",
+      "publisher": "에듀프레스",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30699"
+    },
+    {
+      "title": "[배주호 칼럼] ‘북한말 퀴즈’로 버티는 통일교육",
+      "publisher": "에듀프레스",
+      "topic": "교사",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30698"
+    },
+    {
+      "title": "AI 슈퍼사이클을 국가 도약의 기회로[기고]",
+      "publisher": "한국일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.hankookilbo.com/news/article/A2026120110470004369"
+    },
+    {
+      "title": "[기고] AI 시대, 교육 패러다임 바꿀 때다",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.chosun.com/special/special_section/2026/12/01/S434O2WMYNHXFF2FVNHL4GJYAI/"
+    },
+    {
+      "title": "[노트북을 열며] 공정한 시험을 파괴한 건 AI인가 인간인가",
+      "publisher": "중앙일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.joongang.co.kr/article/25483374"
+    },
+    {
+      "title": "[사설] 차기 교육부 장관의 조건은",
+      "publisher": "한국교육신문",
+      "topic": "정책",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtTmdsdTZkc05VSUNHRnNELVJqZlZsYVBUYV9aWUlaYmhBaHYtd2o1d01WSngxMlZlc0RRazVpTm1jM1BPR3hzSm9CWGo4X0V1NGxoWXdJUXJyUUlBZC1Z?oc=5"
+    },
+    {
+      "title": "[월요논단] AI 시대 수업은 함께 볼 때 보인다",
+      "publisher": "한국교육신문",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2cVY2Qnh3SUtZbWs2SVdueUpoYkZZa01NUlhkRTlKVEpheGc4UXJVanN0LXBUXzdPdXZLSy1Xa1dBRm5DZDY5cTNBVXpsM3FSem43SHZRR2JMWjVCNmFV?oc=5"
+    },
+    {
+      "title": "[데스크 칼럼] 'AI 커닝'이 쏘아올린 큰 공",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5dVk2SGE2WkVDUG4tcWJnQ18xeEFSM2g0LVVoMWJPNXBaSUhfYi1HMHgzbUpIMF9lTXZkU0hSaHdCb0xiNHp4WUt6ZnhGQTE5YTNMcm1wZXNqcXJDZkpBTi1EVGk5OWlyWERYZzFOa2jSAXRBVV95cUxOSmpFT3I1QUdVRDlIWWtVQTBGUDYxU0J6V014dTRSMDFTVk54X1pvMmRGQ3FVNUY5SE9JT01zQXJCYXdwTzF1Zkd3aG1SSHdrZ3VOTHVOaU53VUthZ2FxaHFxOWkxY3dvYlFEWEZoSjREeGc2RA?oc=5"
+    },
+    {
+      "title": "수능 없애자고? 위조지폐 나왔다고 화폐 없애는 격 [과학자의 세상읽기]",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTy1iZTV2NFBvOG4xdU40STJWNUxfUXhxSnhlS18zRkZUU1Nfc1ZyYXhkTmpGNnZfd0xkQkhHTnZuS0EtZ1o5dDBVWlZTbVVCbjVhUFI4V3BlRHVTdURXYURhUVVzUGNla1cw?oc=5"
+    },
+    {
+      "title": "[신종수 칼럼] 민주당사에 ‘신천지 출입금지’ 팻말을",
+      "publisher": "국민일보",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PX0JlbTZqMWZQbjF2THVXMUlsVW5zSEZhZWlKMGNQaHdVcU5hWEdNRlJhcnhqdUcteXZCd2thS2xJWTF6c3ZvYkNnbGk5ejlWQmpwMDM4cEs?oc=5"
+    }
+  ]
+}
