@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T23:41:41.3320933+09:00",
+  "total": 158,
+  "items": [
+    {
+      "title": "대구과학고 총학생회, 고교단위 첫 대법원장 탄핵 관련 시국선언",
+      "publisher": "SBS",
+      "topic": "학교",
+      "type": "news",
+      "coverage": 13,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889905"
+    },
+    {
+      "title": "얼굴 공개한 '수능 만점자'...\"불신의 시대 개선해 나가고자\" / SBS / #shorts",
+      "publisher": "SBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 12,
+      "url": "https://news.sbs.co.kr/news/shorts.do?videoId=50003587181"
+    },
+    {
+      "title": "경기교육청, 교원 살해 협박에 무술유단자 경호원 학교에 배치",
+      "publisher": "연합뉴스",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 5,
+      "url": "https://www.yna.co.kr/view/AKR20261212031500061"
+    },
+    {
+      "title": "전국 125개교 대학 입시 정보 한눈에… ‘2027 정시 박람회’ 개최[대입 박람회]",
+      "publisher": "한국대학신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 5,
+      "url": "https://news.unn.net/news/articleView.html?idxno=602350"
+    },
+    {
+      "title": "[속보] 서울서 20대 남성이 둔기 들고 고등학교 무단 침입…“교사 만나겠다” 체포",
+      "publisher": "서울신문",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 6,
+      "url": "https://www.seoul.co.kr/news/society/accident/2026/12/12/20261212500029"
+    },
+    {
+      "title": "올해 수능 성적표 배부...수시 합격자 발표 18일까지",
+      "publisher": "YTN",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 6,
+      "url": "https://www.ytn.co.kr/_ln/0103_202612111044211509"
+    },
+    {
+      "title": "[단독] [2027수능 실채점배치표] '의대 지원가능점수' 서울대 414점 '톱'.. 연대/성대/가톨릭대 412점(대성)",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 5,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642563"
+    },
+    {
+      "title": "경남도의회 예결위, 내년도 도교육청 예산 52여억원 순감액",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yna.co.kr/view/AKR20261211171200052"
+    },
+    {
+      "title": "경북도의회 교육위원회, 경북교육청 제2회 추경예산안 원안가결",
+      "publisher": "서울신문",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://go.seoul.co.kr/news/newsView.php?id=20261211500173"
+    },
+    {
+      "title": "경기교육청, 계약심사 도입 15년간 1천688억 절감…사례집 발간",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yna.co.kr/view/AKR20261211054800061"
+    },
+    {
+      "title": "韓총리 “국가시험 부정행위, 수능처럼 최대 10년 응시 제한 검토”｜퍼가기",
+      "publisher": "동아일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://www.donga.com/news/shareiframe?idx=article/all/20261211/135184561/1"
+    },
+    {
+      "title": "고등학생들도 '시국선언'…대학가는 단체행동 예고",
+      "publisher": "연합뉴스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212181134Rnc"
+    },
+    {
+      "title": "‘예산안 삭감’ 갈등…시의회 “교육감 사과해야”",
+      "publisher": "KBS",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736887"
+    },
+    {
+      "title": "전북교육청 내년예산 역대급 삭감…작년의 10배 많은 390억 싹둑",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261211097400055"
+    },
+    {
+      "title": "홍준표 “이재명 정권은 아는가? 학생들이 일어나면 체제가 무너지는 신호라는 걸” 경고",
+      "publisher": "국민일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.kmib.co.kr/article/20261212500068"
+    },
+    {
+      "title": "경북교육청, 학교폭력 조사·심의 사례 공유…공정성 높인다",
+      "publisher": "동아일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://sports.donga.com/region/article/all/20261211/135184075/1"
+    },
+    {
+      "title": "경기도교육청, 전국 시도교육청 대상 ‘디지털교육연구대회’서 2년 연속 1위",
+      "publisher": "서울신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.seoul.co.kr/news/society/education-news/2026/12/11/20261211500054"
+    },
+    {
+      "title": "격앙된 법관들, 대표회의 소집⋯ 대학가 전국 공동행동 나서기로",
+      "publisher": "국민일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261211500541"
+    },
+    {
+      "title": "“수능 만점도 서울대 못간다”… 2028 정시 개편안에 ‘공부의 신’ 분노",
+      "publisher": "매일경제",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://m.mk.co.kr/amp/12232528"
+    },
+    {
+      "title": "[2027정시박람회] 안양대 '통합 AI학부 다군 13명 모집'",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642770"
+    },
+    {
+      "title": "경찰 \"'내신냥이' 인증 글 허위…실제 AI 부정행위 없었다\"",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yna.co.kr/view/AKR20261211175300063"
+    },
+    {
+      "title": "대구시교육청, 지방시대 엑스포서 ‘군위교육클러스터’ 구상 공개",
+      "publisher": "동아일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUeVlIWTU1OEdMVi02c2NOaE10TEhSbkF3RTRsY2NnRVlRU1h3OE9kQzMyaHFvb05jbU5VUXdBMmdjQkNvdWlsNDRBRmtTY0dfWUs4OUs5WVFvQjVhZkFvVFNqbVN2NHJrQW5GTURXaEdfZw?oc=5"
+    },
+    {
+      "title": "여수서 AI로 불법 합성물 제작한 중학생 입건",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://www.yna.co.kr/view/AKR20261211171500054"
+    },
+    {
+      "title": "[2027정시박람회] 전주대 '수퍼스타로 키워드립니다'",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642794"
+    },
+    {
+      "title": "[2027정시박람회] 안양대 '아름다운 리더의 선택'",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642777"
+    },
+    {
+      "title": "[2027정시박람회] '주말엔 더 많은 인파가 몰릴 대교협 코엑스 정시박람회'",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642754"
+    },
+    {
+      "title": "수능 성적 발표…“대학별 가중치 살펴야”",
+      "publisher": "KBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Fb0Zhd1Z1UmNpNDF5RWN4Q3cyRDFlLXFZeFF0QXNGZ1BZUUtZM04wQ2dSWWFXcmpIM0FRWGN6cWlfWnVmMno4T0VXUlNNazcyV1ljZjEzQnhQVDg?oc=5"
+    },
+    {
+      "title": "부산교대·부산대 통합 앞두고 한국형 종합교원양성대학 청사진 나왔다",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261211500075"
+    },
+    {
+      "title": "2027수능 성적 발표 후 N수 고민.. 2028대입개편 리스크 속 ‘편입학’ 대안 부상",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOZEw5N1Y0eHlGTkRrUGtsaTYxd3drWHU4YzMxTXFEUHBkTm1lbUFJZEt3dHlxSWdvdkRObHd4X0ZQd2QtLUdSNldQQm9BRUtoT080bjlvajduSkZLSmdnMVNYMVFkMFNBYk1yRg?oc=5"
+    },
+    {
+      "title": "\"마음건강 챙긴다\" 전북교육청, 내년 모든 학교서 사회정서교육",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261212035600055"
+    },
+    {
+      "title": "울산교육청, 11∼12일 'AI· 디지털 수업혁신 나눔축제'",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IV2RWU25oYVh3UDlRbmlJQXJMalQ3bzhNamtWTzg2cFZkeG1jVHd2NmR2X0ZQRnd6bXNBYTFsNkxoMFo1NGs1YTFpcHdxcnJMOTY3aE02MERzTEXSAWBBVV95cUxQUVZIeTdQaVJEb2gxTTI5RllMb1pFU1oyRTlFN0hSUktTZktPN1EtZEVKVHdzRDFvU2hKdW5iUmszdm1KejNyRWN1bUhwTzRodUdZTklONXZvLW93Ynd6LWY?oc=5"
+    },
+    {
+      "title": "배움터지킴이도 못 막았다…여장한 10대, 여고 화장실서 발각",
+      "publisher": "국민일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261211500147"
+    },
+    {
+      "title": "“선배의 정당이 사법부 독립을 흔든다”⋯‘대통령 후배’들의 시국선언문",
+      "publisher": "국민일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261211500589"
+    },
+    {
+      "title": "한남대-항공우주산업(KAI) 교육과정 공동개발한다.",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642817"
+    },
+    {
+      "title": "서울시교육청, 2027년 디지털 성범죄 예방사업 확대 계획",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=602380"
+    },
+    {
+      "title": "김선희 경기도의원 대표발의 ‘경기도교육청 학교 업무경감 지원 조례안’ 본회의 통과",
+      "publisher": "서울신문",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qeThReDRDMkUzRDc5NmtHbTdUUEdqTk9zQTVrUHoxLURJNV94VG1yWjJuajlwSXVMZVpndEVOWHlvWXhUTkI5T3BEVlkwSXhWWkpz?oc=5"
+    },
+    {
+      "title": "“수능 만점 감출 이유 없어, 3년 함께한 친구들이 증인”",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.chosun.com/national/education/2026/12/12/3755H6KFEFFDLKDAUQ2CN4YAY4/"
+    },
+    {
+      "title": "탄핵 규탄 대학가 시국선언 확산 .. 상명대 “어떤 권력도 군림할 수 없다”",
+      "publisher": "에듀프레스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30738"
+    },
+    {
+      "title": "[2026 혁신 대학을 가다/건양대학교]전국 사립대 취업률 2위… ‘75.7%’ 성과로 입증한 취업명문",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ed1YyZjQzaHM3LVlPdTl0ZHVrMjZZR3R0VU1yQW9mTlhHNTE2dEtmNjdpMGFJbUpQMm1uYUstM0pKT3F1UFl2azdzUFRFRXZrLUJtbk54MjFBUzliSzBVMEdxdS1TQQ?oc=5"
+    },
+    {
+      "title": "국립군산대 과학영재교육원 '2026년 찾아가는 STEM+I 생각교실' 성과발표회 개최..협력 학교 교사 사례 공유",
+      "publisher": "베리타스알파",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WYUx6Y1hkZ2ZVTjl1U1ZiRER4ejZwSjRfQVZYN2NCZy01WVBNbXg0RU4wamNYc0psYWM5TU9FeThHb1I1azlaN0l0MDdleFlVdUxSMWJVQk9RY0cxdktBZ2dkZWIybkNQbzlZOA?oc=5"
+    },
+    {
+      "title": "경남교육청, '문제 해결 중심' 정보교육 수업 역량 강화 연수",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261211146200052"
+    },
+    {
+      "title": "울산교육청 노사, 사랑나눔 김장 봉사…복지시설 11곳에 전달",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261211138400057"
+    },
+    {
+      "title": "[앵커 선도대학을 가다/전남앵커센터] “대학 없는 시‧군까지 대학이 간다”… 전남형 동반성장 본격화",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=602278"
+    },
+    {
+      "title": "[심층] 수능 영어 1등급 3배로···수시 충원 거쳐 1월 4일부터 정시",
+      "publisher": "MBC",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MTUJuTW50MGNSbVVsSE9faUJlWms4ZHUzcWcyemJPeG9RR3lpRG9lczFfSVVsdUZ2SG51c0tUM1V0allDOUxTT1ZwUUI?oc=5"
+    },
+    {
+      "title": "서울 마포경찰서, 주한미군과 홍대입구 합동 순찰",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.chosun.com/national/national_general/2026/12/12/XBVKWLLVFRHLFCVIYLSZG5NRPQ/"
+    },
+    {
+      "title": "'골칫덩이' 수능 난이도... AI로 잡겠다는 평가원 [자막뉴스]",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoTWZoTTFUMXJxVkRPZHBLM1E0YXc5Qm84T3lPQlZOc1M3RC14amo4N2ZYeDlUSjBoT2EtOGg4WFlCZi1IWHNkaEhvampBSnpWX3FucDktRHpjVE5JVVE?oc=5"
+    },
+    {
+      "title": "대학가 'AI 부정행위' 어쩌나...첫 감시 시스템 개발",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JcDhEU2ZFeXliS0dPQWppbG1QZklYSm4xZXQ2emVrWUMwRGtYRE5ZRUlVZVVpMkpFYy1DR3VzczdhS1F4NzNKRzB3c1NrZDNQQjA5ZWZrZ1YwTmtTcXRjcnBCRnV3Ri12aVR4bGM2anZ6YmE1RlE?oc=5"
+    },
+    {
+      "title": "경북교육청, 보건직 공무원 직무연수…학생 유해약물 예방·대응 역량 강화",
+      "publisher": "동아일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hTHR5M210bm5zVFpkQTNzY3Vha0UyNjlRVHhGUEVBakFLWERSUGZNdVdXMUczSVh0aV9qR29WVF8zTkhNd2NQVEU1U2FJaFBpc3ZFVXZrazZ4RVY2ZXBSQmpoY25jOXdiaF92OEZvZ3ZGZw?oc=5"
+    },
+    {
+      "title": "전북교육청, 연말 공직기강 특별점검…현장·사이버 병행",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03Z3pLLTI3eVF6NXM4R0VOZzZtaUpiYTdidUY1Qk8wVlppRFMzYWphTnR0QWZPVzhLVXNUQmduWmtrSnJtMk9rQ05MRzROYmUyVTN5YkhSX2g2WG_SAWBBVV95cUxPdE5rbWhzWVFqVVJ6WFVna19QODJtM2JuZExSTGFUNk1uZV9ETnBrVmNzWjVrTTJrZU1kbnB5ZnkyOXBManI5bm5TQjFrLUw2aHZfcXN4eHJRRzJOdGU1REI?oc=5"
+    },
+    {
+      "title": "[단독][2027전국자사고경쟁률] 10개교 1.41대1 '10년래 최저'.. 외대부 하나 인천하늘 톱3",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642559"
+    },
+    {
+      "title": "[2027정시박람회] 한국기술교육대 '취업률 전국 1위, 이건 못 참지’",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642803"
+    },
+    {
+      "title": "부천시, 어린이 안전대상 대통령상 수상…현장 중심 모델 정립",
+      "publisher": "국민일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261211500237"
+    },
+    {
+      "title": "고교 성취평가제 전면 전환 로드맵 제시",
+      "publisher": "한국교육신문",
+      "topic": "학교",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91eUhMejU5dmpkX29zV2pNejhBLVhuYlBObFhHRHRGMm5SQnljcnhneV9OblhLTU84eDh4SnY4aEUtZnlNY1kxVWNpOTJaemdPM21OSXVaaDYxQjVNNkhj?oc=5"
+    },
+    {
+      "title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기",
+      "publisher": "KBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16S2d6UmZZa1RyclJDOG4zSnMyRWJ3aGVSMnJqWi1YV2FfRWZnUG9zVlhZUGRybnU2dU1kSzRjRkt0ZVJGNXNfQUlfWFdEdEhSVHlxSk1qRG5qSmlRc3M0ajlERHNMY0c4MVhF?oc=5"
+    },
+    {
+      "title": "물불 널뛰는 수능 영어...\"AI 출제 착수\"",
+      "publisher": "YTN",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ham5QTklsTzBJZ29CRFA5NXRCc2hSdndBUXQ3RDhhd0NQOERYRjF6QkplR0V1aDNQTGtWZGI2LW5kbTlwMFJ4ZTYySUktRFpFRl9waFJ1SWVRVDJWeHc?oc=5"
+    },
+    {
+      "title": "수능 만점이 '혐의'가 됐다… 잘해도 해명해야 하는 '불신 사회'",
+      "publisher": "한국일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vTmJSeW1qM3Y3TkZybmtiUlFLb0c1LVk2YzNNWEJ3VWxZSXJvRzcyR2F2LTJONnFyNTNnaTlYUmstcGZyXzFENGVZYmRlWUpOcHBRZWI2alY1ZDBHdVBqRTRXWXFiRmtILXk4S05B0gFzQVVfeXFMT2hEaE0tVU1kVk9nWUFvVWtDTHpHeUhwSTJ1WUkwQ2dzQzlLNXMwczFZSDR5Nnd6MkNUN1E5M0xBbWo4MXhDQl9JOXdhSVNXeFhxc0lEOWR6LXl5bFp6d2hUdTg0WDhwemlrdlZrQVlNaU1sVQ?oc=5"
+    },
+    {
+      "title": "'AI, 모두의 일상으로' 오늘부터 사흘간 축제",
+      "publisher": "EBS",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdWYwbFliUjNwYmhQZXZPMTVNdlYzYzJwSkFqUHFpSTZQR004S2ZUX1Q2dTNQd05nODc5a3ZURl8yN0tUaXBSLUJKUlVnMVhZeFJwSXNqRkJlS2Zic1otSDVLTnBDLVA5U05Vc1p2ZVg1eHp3Vl9CS2lIYUxqcXR6RkZYZw?oc=5"
+    },
+    {
+      "title": "“내년 수능 확 바뀌어, 재수는 없다” 정시박람회 오픈런",
+      "publisher": "조선일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.chosun.com/national/education/2026/12/12/F7AK6IFLJZGNVOWMQQT6FRBPMA/"
+    },
+    {
+      "title": "계명문화대, 1급 응급구조사 국가시험 100% 합격… 대구 최초·대경권 유일",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=602363"
+    },
+    {
+      "title": "울산교육청, '학력 인정 문해교육' 운영기관 5곳 지정",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fZ1dBTmhnVGlXNzVSdGNsbVBEZ3g4UFIyV0xYTmtOWEs0a0g1cG9WczFVSUxneU9BM0dBV083MWItdlN1bkZXNG1Ed2hEMXJRS2N1V1JDbmpiRWvSAWBBVV95cUxNRWppdnZPVWo1MjJURG5xUFZmVWxMUTlQN2FPNlJOZFhEODM1LWZ4QldoQnFVNUgyem1ZZTdDQW9xUFN1U29BWjczUzZpYXZyN0pJN3JZZ3E0OVJqVElSbWE?oc=5"
+    },
+    {
+      "title": "[문택주 칼럼] 교과서는 누가 만드는가?",
+      "publisher": "에듀프레스",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30739"
+    },
+    {
+      "title": "뉴스데스크",
+      "publisher": "MBC",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://imnews.imbc.com/replay/2026/nwdesk/"
+    },
+    {
+      "title": "[사설] “무엇이 내란인가” 묻는 대학가 시국선언 봇물",
+      "publisher": "조선일보",
+      "topic": "대학",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.chosun.com/opinion/editorial/2026/12/12/EMWTUVO3RZB2HFV7RQSN6H5Z34/"
+    },
+    {
+      "title": "[한석수 칼럼] 2027 지역 대학을 위한 기도",
+      "publisher": "에듀프레스",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30735"
+    },
+    {
+      "title": "[기고]AI가 정답 찾아주는 시대, 수능은 무엇을 평가해야 하나",
+      "publisher": "경향신문",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.khan.co.kr/article/202612092008005"
+    },
+    {
+      "title": "수능 부정행위 대처로 확인된 한·중 기술격차, ‘AI 강국’ 꿈꿀 자격 있나[기자수첩]",
+      "publisher": "한국대학신문",
+      "topic": "AI교육",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnV000TGs5UUxGQ09wQk5CY25LX3hxZGpRTjU1enVTMC1pU3lTdzRHX2FicFVPa3NKaTBqMGF4Y1J4NnB1dnoyU1gtV2FIVkFaNW1hMFBnbWZpTmxLczRvdjdFMjlBUQ?oc=5"
+    },
+    {
+      "title": "[기고]국군사관학교, 시대 변화 대응하되 3군 정신 계승해야",
+      "publisher": "경향신문",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqRHlfZVdqX0JqbW9sM2VQU0dVa3FFYTQyUEZTMFg5bWozTkdub2R6MHJBWW9Wa0tSVVNDdklMaGxobXBHUHFHLWZta1dOQmlUb2ZTUThYZDAyeEd0NWdF?oc=5"
+    },
+    {
+      "title": "[고성근 칼럼] 가르쳤다는 것과 배웠다는 것은 다르다",
+      "publisher": "에듀프레스",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30725"
+    },
+    {
+      "title": "[여적]기로에 선 ‘4세 고시’",
+      "publisher": "경향신문",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nR0hsbEhtUFRJZG83MGV3UzBybXFIR2p1QTdqLUlpNWU3dlc3MU03VUVwR0hCazZFNWZJVXBjRWRGY3lBQ2JlUTZtYlhwbTFJekJlQUFwQnk4cmVRS3hz?oc=5"
+    },
+    {
+      "title": "새로운 것을 만들어가는 글로컬대학 [기고]",
+      "publisher": "한국일보",
+      "topic": "대학",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aLWhPS0JXQjBLX3lRSXMzZE5iYzVvUGthWVd4Z3p6QmVwM1lHdWVGUkYwOHBPdnFPZ0NMZWlRYXNvWm9HbHR6azZ1d1FSUVpDLVowUWVVOEhKV0RQc3dYd25kQmxSc0x2SDJkcXZ30gFzQVVfeXFMTUdYc2cxeUstUUJLMG5LT3hCSEZYUFJ5ekRBTlNqN3BkLVhucWc2NnhKVXBWd2p5S3dXUk1qWW9xZG96bHRDNzhHdXh4ZWFpcXpHS09PVFJCUnhwMXQtSmhRUlZueGtPS19OT2xmRV90NUN5MA?oc=5"
+    }
+  ]
+}
