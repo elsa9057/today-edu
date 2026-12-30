@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T22:41:19.0594576+09:00",
+  "total": 251,
+  "items": [
+    {
+      "title": "[속보] 아주대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "publisher": "한국경제",
+      "topic": "학교",
+      "type": "news",
+      "coverage": 16,
+      "url": "https://www.hankyung.com/article/2026122391517"
+    },
+    {
+      "title": "대입 정시 원서접수 수험번호, 무작위 부여…서버도 추가 증설",
+      "publisher": "한겨레",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 9,
+      "url": "https://www.hani.co.kr/arti/society/schooling/1293105.html"
+    },
+    {
+      "title": "금속탐지기 울리자 \"피어싱\"…수능 부정행위 사건 전말",
+      "publisher": "SBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 9,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KUGIwR0habmxBNTRjNGhaN3BiSEM3ZjRhYlVMektoblRmR19aUDBldF9XVWZLNUxMaVVta2pseE84UXFLMVVfM2h3SWxsNDBqWjFLeTVRems5QzNwN2dhLUR3ajZDS3g3ekHSAWZBVV95cUxNVm1pUFp5bnNvemQyUnJuSmF6VDk2Mjk5SmNYQ21kalFsQmZVSGRfQmYycXFKTXFLLXk1U2tMcWhPWFpuUi1OblRaQWRWcFB6bkIycEt1T09oYnJ3bldCeFJZY0VNRHc?oc=5"
+    },
+    {
+      "title": "해외서도 쉽고 편리하게…교육부, '모두의 한국어' 전면 개방",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.yna.co.kr/view/AKR20261222056100530"
+    },
+    {
+      "title": "국립창원대, ‘글로컬대학 혁신모델 우수사례 경진대회’ 대상·최우수상 휩쓸어",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://news.unn.net/news/articleView.html?idxno=603184"
+    },
+    {
+      "title": "[인사] 서울시교육청",
+      "publisher": "에듀프레스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30778"
+    },
+    {
+      "title": "최상위권 판도 흔드는 2028서울대 첨단분야 '302명 증원'.. ‘경영대까지 확대 추진’ 촉각",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644731"
+    },
+    {
+      "title": "울산교육청, 학생맞춤통합지원 내실화…올해 평균 11.2회 운영",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261223145400057"
+    },
+    {
+      "title": "서울교육청, 학생·학부모·교원 300여 명과 교육공동체 협력 방안 논의",
+      "publisher": "조선일보",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://edu.chosun.com/site/data/html_dir/2026/12/22/2026122280168.html"
+    },
+    {
+      "title": "[인터뷰②] ‘대리수능’ 배현성 “차강윤·박윤호 장기 자랑에 ‘깜짝’…끼 넘치더라”",
+      "publisher": "경향신문",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://sports.khan.co.kr/article/202612231731003"
+    },
+    {
+      "title": "경기 고교생 수학여행 50만원 지원 사업 내년부터 중단된다",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261223157400061"
+    },
+    {
+      "title": "'내신 AI커닝 대책' 시행했지만…교사 47% \"기기 식별 어려워\"",
+      "publisher": "SBS",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904482"
+    },
+    {
+      "title": "강미애 “공공기관 세종 이전 환영…교육 수요 안정적 대응에 총력”",
+      "publisher": "에듀프레스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30780"
+    },
+    {
+      "title": "고대 차기 총장에 유병현 로스쿨 교수 : AI해설",
+      "publisher": "매일경제",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 4,
+      "url": "https://mai.mk.co.kr/news/briefing/commentary/12240781/society"
+    },
+    {
+      "title": "전남광주시교육청, 교권 침해 대응 전담 조직 신설",
+      "publisher": "한국일보",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RWkJ4OXl1Y0daamZVUHo5NGJUMTRDS1JKNmZJMGp3N1FUVk4xVExENUpYZ2FtTG55YkIxSl91b1hBUGVCY1FydV9hWm53cDVZekExVnVyZU5UYjhFdVhJX2ZqaDV2czNtTFBMQ3J30gFzQVVfeXFMUDd0bER6NTRBeVZya21xSGs5alk1eGl0SnpjbF9zVW95WUNkeER6NkNnQTcwWWJGcG9jemJyclpCY2Z5Ym5uSDN3amp2a0U3N2Z2ZFUwdm5lVGUybC1zX0VhcTFndVpOMnBiQ0dVNUo1aGJfbw?oc=5"
+    },
+    {
+      "title": "경북교육청, 적극행정 경진대회 12회 연속 수상…전국 유일",
+      "publisher": "동아일보",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://sports.donga.com/region/article/all/20261223/135255403/1"
+    },
+    {
+      "title": "대전교육청 예산 517억↓…오석진 교육감 \"사업 원점 재검토\"",
+      "publisher": "연합뉴스",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aMHBYalBrMFFrc0hJbEFNWE9VYVhHTUstV3IyOXNKbEpNUG1FWXZIREJTYlJkNDJka1FwYXc3MVRzVEVCckhnVHVqRDhIQUpFOThLMUlRQ0pwRjDSAWBBVV95cUxObWFHS3gzb0xSR1p6SWFkR0lGMGtoeE9Bb3diU1FEQnpuSEFxNExSb2VlcnF5dDJhdllRQW5QMjBDYWdmWWYxTFpIOUtFTk84a1V2Mm1DVDZpNjEyc09VZGM?oc=5"
+    },
+    {
+      "title": "전북교육청, AI 교육 선도·중점 학교 200곳 공모",
+      "publisher": "매일경제",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://stock.mk.co.kr/news/view/1222731"
+    },
+    {
+      "title": "[2027정시특집] '세계로 뻗는 비수도권 최강사학' 영남대 739명(16.0%).. '신설' AI융합전공 '다군 8명'",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644772"
+    },
+    {
+      "title": "[단독][2027수능] 만점자/수석 등 최상위권 8명 중 4명 '수시 서울의대행' 확인.. 정시 서울의대행 '3명 압축’",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0N2ZGSkRnWGpNRGRiYkM5a1Q2WnFMOU5XcWxjdlB5RTJHc0Y5NGVGbUJYZGV0Umd4dUNQQ1hMWnotd3RrZzN1N3VybUFFNEhMX3BCNFZ1VVVITkJ4Y0tUbEJKdmE2cUVONFB5YQ?oc=5"
+    },
+    {
+      "title": "부천대, 전문기술대학원 포럼서 논문 1편·포스터 1건 발표…석사과정생 발표 성과 공유",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=603176"
+    },
+    {
+      "title": "'대입 개편' 전 마지막 수능‥\"작년보다 정시 지원 신중\"",
+      "publisher": "MBC",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oUjVqdnhiZzRuSzQteDN4TmxHTnN3WGM4U21FWnE1NF9sSDhLa2lhSUxMamV2NWNHb1h5U3pMazMtNHFCemFQYXNOTnM0NEVrSzNqSlJlR3BNWUdsS0NVZHNiTVBzSVFKZXhhOGFsVFBsV20xVEFjU9IBeEFVX3lxTE5OcHVIWVpnWWZoLUw1Mk8yZ2VxaS1RZVJlZzVaTnctWlZCUlJiMF9mRXlHWU90X0M0SW5yN0Jjc0lxdW9SZzZnaFl6X0V2NTl2RElEQ2lOSWlERkNGMWhoNkc4cGVULUVLXzF5MWVHYUgxbmJGZjNsNw?oc=5"
+    },
+    {
+      "title": "KAIST, AI 쓰는 과제·못 쓰는 과제 나눈다…평가·입시도 개편키로",
+      "publisher": "조선일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN1lNc3ctbUlpVG9YdlZWR1hLcXpsS2lXM25ucndjM3d5VWJXLV9mM2ZSN1VTZklsWlpxSVl1SGF6Sm1vd09RRE9wQmFUeWZuRk13X2lzcGRVRXJNZHB1X0NDbmlTM25aRnM3Ql8zbkdFVmxsZE5sX3lSVTVVYTBKbkJLWQ?oc=5"
+    },
+    {
+      "title": "하늘교육 '전국 영어/수학 학력경시' 우수 지도교사 3명 시상",
+      "publisher": "베리타스알파",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80RE93aGZpNDVaNW1SZUVhb05kbC1xMGFtS3M0elZZNnVrZ2N1alhLdkRCWHBVNUE3QWFKRkw5QUpLZGM2Z3FQMi1WLUxDZnE3czRaRDltS0VabTVnbnZRQUVxdmM3d3g3UFJ1Mw?oc=5"
+    },
+    {
+      "title": "2027정시 경쟁률 '막판 깜깜이 3시간에 발표는 다음날' .. '수요자 친화 포기한 거꾸로 행정' 교육부",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9waUVHSy1jYTlSd09MaXB0YzdZcGpYM0tCazV0LVpDYVRGbFFCVVRhMUo5LTd2QUdkb2tlSGZwbU5NRm9yUWh0TlhUeGhCRW9WOXZkZndsenMwYWR0WktYdlZHYTZlWFo5d2NDVQ?oc=5"
+    },
+    {
+      "title": "교육부, 대학 정시모집 앞두고 접수 시스템 안정 강화…“수험범호·경쟁률 발표 개선”",
+      "publisher": "KBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wQXVabWNvUEw3Z1MydFpNcnpzcUd3MDNDQ3BtdGNyWnJJVUdQNVpZbVI2eS0yWEtHQmF4dzRJSm1STFVQc1paYU55UjVxbGN2aWJmV1pTSXA0Smc?oc=5"
+    },
+    {
+      "title": "상지대 AID사업단 원주시청 공무원 117명 생성형 AI 교육..올해 최대 규모 '기관별 맞춤 실무 과정'",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644768"
+    },
+    {
+      "title": "인천·경기교육청, 수업 혁신·업무 경감 공동 추진",
+      "publisher": "한국교육신문",
+      "topic": "정책",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWE1rTHpPMHhSekVWRmQ0T0xQdnhiVnJCdU5OaGh2ektYanRmWXdmMk9WaEVidU5pWE4tUVhHSGE3MWlIYXFLTHE0emVQdEVvZmQ3TDYzYVllTUJPRXRj?oc=5"
+    },
+    {
+      "title": "\"안내 후 통화종료\" 충북교육청, AI 전화 민원 대응기준 마련",
+      "publisher": "연합뉴스",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261223112800064"
+    },
+    {
+      "title": "부산교사노조, 위원장 김한나·수석부위원장 허소영 당선",
+      "publisher": "에듀프레스",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30781"
+    },
+    {
+      "title": "지능전자공학부 신설 114명 모집…자유전공학부, 입학 후 계열 무관 전공 가능",
+      "publisher": "한국일보",
+      "topic": "학교",
+      "type": "news",
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRm9WY1VjeE9jTHE0d2Y2YUc1LWhpa1JpYklwQmVuMEVZNmNFMkd6VFF0SVJQeWZWTGZUUmlsVm9lY2tYcU5oRXYtSElWelJkVVQ5Y3FzaFpfakZSNkY5ejVFUjBtMmxRMm8zX3NMSDh5bUHSAXNBVV95cUxQMUZvVmNVY3hPY0xxNHdmNmFHNS1oaWtSaWJJcEJlbjBFWTZjRTJHelRRdElSUHlmVkxmVFJpbFZvZWNrWHFOaEV2LUhJVnpSZFVUOWNxc2haX2pGUjZGOXo1RVIwbTJsUTJvM19zTEg4eW1B?oc=5"
+    },
+    {
+      "title": "부산시교육청 AI 서비스 통합 시스템 '펜즈' 가입자 3만명 돌파",
+      "publisher": "매일경제",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2M240WTVTMnloMGlpbi0zc0JkQ2NVZXhXQVVLZXFpRVRWTkk4Z01mUnotNGlGZjFTdVlsejUyQkNkU01vSlBYT3RZdGtZNkhPdVE?oc=5"
+    },
+    {
+      "title": "AI가 ‘성차별’도 배웠다⋯노동부 양성평등위 “최종 판단은 인간이 해야”",
+      "publisher": "국민일보",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261223501022"
+    },
+    {
+      "title": "대구교육청, 2028 대입전형 분석 영상 공개",
+      "publisher": "KBS",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNd3haTDFkU2Y3QlJ6bFp4bXMtbzdMcnpnWTJSTTlidFVRRVo0VURkQjJMbkNpRTNueTJ2YXBzVjZhUFBZR2ZaUExKVVpVcWVMcXJ2WHBGb1BacTg?oc=5"
+    },
+    {
+      "title": "국립순천대, 청년도약 인재양성 부트캠프 'AI Advanced 과정' 성과발표회 열어",
+      "publisher": "베리타스알파",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644794"
+    },
+    {
+      "title": "‘교사 피살’ 세종시, 학교 안전 강화…방문 예약제·금속탐지기 등 도입",
+      "publisher": "경향신문",
+      "topic": "교사",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4WkgyYncyMExVcmotc0E0LXJ6QjVWQk5sV1VlVHowLVROdWNoNzlIV1BwX0RCVVROQ0habW8tZ01HeDhzdEZieXQ4T1ZfNDh6WEJZcUx1S1JFUdIBX0FVX3lxTE4zZVUxcWN2UENLZEt6SDlMd19xcG1QY0xpUkZWbDU1aE1SeW5tTW5fZzdmQlRETHU3bHk2WUFwNWw5SFk3NG1QaFpPWVlGOXBCYktJQy03NElaampfTDNn?oc=5"
+    },
+    {
+      "title": "이광희 서울시의원, 예산 1억원 확보 성과… 신원중 ‘신나는 AI교실’ 문 열어",
+      "publisher": "서울신문",
+      "topic": "AI교육",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://amp.seoul.co.kr/go/20261223500267"
+    },
+    {
+      "title": "위례신사선·GTX-D·F 반영⋯하남시민이 뽑은 1위 뉴스",
+      "publisher": "국민일보",
+      "topic": "학교",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261223501669"
+    },
+    {
+      "title": "대학생들, 국회 앞에서 본집회…'임을 위한 행진곡' 제창도",
+      "publisher": "연합뉴스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261223214144Wxk"
+    },
+    {
+      "title": "총궐기 집회서 정치구호 배격한 대학생들…\"윤어게인 절대 안돼\"",
+      "publisher": "연합뉴스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://www.yna.co.kr/view/AKR20261223177700004"
+    },
+    {
+      "title": "[단독][2027수시] 가뜩이나 촉박한 추합에 제동 건 대교협.. 고대 연대 1차 추합 24일 0시로 연기",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644812"
+    },
+    {
+      "title": "與 “국회 오는 대학생들 목소리 경청해야…국힘, 曺살리기 몰두”",
+      "publisher": "동아일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Politics/article/all/20261223/135255337/2"
+    },
+    {
+      "title": "졸업 직전 학폭도 대입에 반영… 입학 취소 가능하게 근거 마련｜퍼가기",
+      "publisher": "동아일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNME4wQ1lETVFNMGVpWVZYTXhrU1M5M09OanpTeDBHT2l3OE54aE1iZUdHNGszUndQeGNZNlNqWk5FSlRaOERxU0JlQmUxT18wSGdsYjI3QmFoTS1IdExUU2pxQzZtOWZaZ1RtM1NnRlp6U0dsRHFZU24xaGVMRVJzOQ?oc=5"
+    },
+    {
+      "title": "[현장연결] 전국 대학생 총궐기 본집회…\"탄핵소추 근거, 시민 앞에 명확히 밝혀야\"",
+      "publisher": "연합뉴스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH202612232233002A3"
+    },
+    {
+      "title": "\"부끄럽다\" 동참 끌어낸 고백…이견에도 \"야유 맙시다\"",
+      "publisher": "SBS",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907309"
+    },
+    {
+      "title": "“권력남용 역사 되풀이 말라”…거리 나온 청년들 “탄핵은 정치 보복”",
+      "publisher": "동아일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Society/article/all/20261223/135258384/1"
+    },
+    {
+      "title": "‘서울의 봄’ 이후 46년만에 대학생들 한강 건넜다…고교생도 참석",
+      "publisher": "동아일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Society/article/all/20261223/135258302/1"
+    },
+    {
+      "title": "與, 대학생 공동시국선언에 “겸허한 자세로 대화할 날 기다릴 것”",
+      "publisher": "동아일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Politics/article/all/20261223/135258581/2"
+    },
+    {
+      "title": "총궐기 행진 시작…\"권력남용 멈추라\" 시국선언",
+      "publisher": "연합뉴스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261223203934qdp"
+    },
+    {
+      "title": "총궐기 후에도 ‘曺탄핵 규탄’ 계속…29일까지 학생총회 줄줄이",
+      "publisher": "동아일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Society/article/all/20261223/135255942/1"
+    },
+    {
+      "title": "전국 24개 대학생 신촌 모였다…‘曺탄핵 규탄’ 국회 향한다",
+      "publisher": "동아일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Society/article/all/20261223/135257372/1"
+    },
+    {
+      "title": "신촌 대학생 집회현장, 의대생들 봉사하고 '과잠 안전요원' 분주",
+      "publisher": "연합뉴스",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.yna.co.kr/view/AKR20261223155600004"
+    },
+    {
+      "title": "[자막뉴스] \"부모와 의절할 각오로 나간다\" \"난이도가 달라\"…전남대서 2년 만 학생총회 열리나?",
+      "publisher": "SBS",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906980"
+    },
+    {
+      "title": "추위도 잠시 쉬어가…아침만 영하권[내일날씨]",
+      "publisher": "한국대학신문",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.unn.net/news/articleView.html?idxno=603209"
+    },
+    {
+      "title": "日아사히 “탄핵으로 삼권분립 붕괴 우려”…요미우리 “정치보복 인식 확산”",
+      "publisher": "동아일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.donga.com/news/Inter/article/all/20261223/135255938/1"
+    },
+    {
+      "title": "전국 대학생 '탄핵 규탄' 목소리, 여의도 집어삼켰다",
+      "publisher": "한국경제",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QVGVxM2FLb25vRHFraVNYSXo0Z2x0NE5CQkpEY3BrNGJqcWx1R0Rob0ZxazJ1Nm5mOWkwNEhVeUdUN0l3TnZLMXhFNGxEcGhfaF9uWmZJUmFJQQ?oc=5"
+    },
+    {
+      "title": "24개大 신촌서 총궐기대회... 포항서도 ‘曺 탄핵 규탄’ 상경",
+      "publisher": "조선일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.chosun.com/national/national_general/2026/12/23/2OBGSKI6UJDFHNHE62NX4HL7II/"
+    },
+    {
+      "title": "외대·시립대·과기대 탄핵규탄 결의…청년들, 신촌으로 집결 중",
+      "publisher": "국민일보",
+      "topic": "대학",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261223501711"
+    },
+    {
+      "title": "‘2027학년도 정시 전문대학 입학정보박람회’⋯전국 31개교 참여",
+      "publisher": "국민일보",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://www.kmib.co.kr/article/20261223501636"
+    },
+    {
+      "title": "[2027수시] ‘아직 끝 아니다’ 상위15개대/의대 차수별 추합 일정.. 고대 연대 서강대 숙대 23일 1차 발표",
+      "publisher": "베리타스알파",
+      "topic": "입시",
+      "type": "news",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsRmNtR1ZBSEMzWV9iblM3VnNNb0RHM2xCRzUzc21mLU00c3FtLTUxUk5LUVIzaEVYbHFibzdtb3RYOVl3cDdzNXhZTnNXT1JvSnFiV3dwM0pFWFlFMUpBdXNQNnpmeUtGcDlPbQ?oc=5"
+    },
+    {
+      "title": "[민기식 칼럼 10호] 책 너머 ‘교육’을 찾아서, 윤편의 수레바퀴",
+      "publisher": "에듀프레스",
+      "topic": "교사",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.edupress.kr/news/articleView.html?idxno=30777"
+    },
+    {
+      "title": "[만물상] 학생총회의 ‘놀라운 인내심’",
+      "publisher": "조선일보",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.chosun.com/opinion/manmulsang/2026/12/23/CRL3CPBLWBHUHO2U376Z2Y3BQE/"
+    },
+    {
+      "title": "[사설] 거리로 나선 학생들, 대통령·여당은 책임있게 응답해야",
+      "publisher": "한겨레",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CYkFwS0NSTll3enc2VXZNRTBLU1NmbGZzQmhlczlNTUphWXc5b2pNVW1wN3VzdW1VLWxPUjBvcHhsaFExMFZzdzBpNjFQaXR3dFRnR1JJNDB5dkJiV3h0Rk50cVZvbkJHRGc?oc=5"
+    },
+    {
+      "title": "[기고] 교육의 설계도를 현장에 넘겨라",
+      "publisher": "매일경제",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ckVubUU4UmY5YzZJcjcwUGw5aTZyWUFRVG9vc0cwMVdLQ2t5VFh5T3hPWml0b1ZqU0pDdEVjMk9GTHd2Y3htZzhFMDFMRXdUM1BNWUJVN0NBN3c?oc=5"
+    },
+    {
+      "title": "미래 전쟁의 승패, 사관학교에서 시작된다! [기고]",
+      "publisher": "한국일보",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.hankookilbo.com/news/article/A2026122113360005745"
+    },
+    {
+      "title": "산불 교육 첫걸음은 수칙 암기 아닌 판단력 훈련이다[기고/최은형]｜퍼가기",
+      "publisher": "동아일보",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3c0YXE0QXR2WlRIak1idjJZYnp5ZlJaTWg3TjJkb3FFWVM2N2ttWFhRTk1UUVB1bnF1b0FyeXZob0dIUWJCUU1KLWc1c1BFZUVnVTgzaGUtVUpkcHg2U2JTRzNKZGlFS2hzLThxRUd6dEFxNElyUVAzVnhab25Ycw?oc=5"
+    },
+    {
+      "title": "[사설] 세상만사에 훈계 하더니 대학생 탄핵 규탄만 침묵하나",
+      "publisher": "조선일보",
+      "topic": "대학",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.chosun.com/opinion/editorial/2026/12/23/JWVY44STWBAI5NS6SDHYWH4GQQ/"
+    },
+    {
+      "title": "[사설] 연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
+      "publisher": "한국일보",
+      "topic": "학교",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mdDBCZTdpWFF5ZDJidC1tcFZnMXhfaWxGQ0VHOHBRZF9TQU5tQnFOVGNZTXU1UDFKX2t0RzNpRXMwZEk4U3IxUHEyTmhxd1NtdnlEMkc3dEZvaVJqNmZvUHZhUWF0OVA0Unh3a2haUEV6MlHSAXNBVV95cUxPZnQwQmU3aVhReWQyYnQtbXBWZzF4X2lsRkNFRzhwUWRfU0FObUJxTlRjWU11NVAxSl9rdEczaUVzMGRJOFNyMVBxMk5ocXdTbXZ5RDJHN3RGb2lSajZmb1B2YVFhdDlQNFJ4d2toWlBFejJR?oc=5"
+    },
+    {
+      "title": "[사설] 與, 대학가와 대화하겠다면 탄핵 철회도 열어 놓는 게 정도",
+      "publisher": "한국일보",
+      "topic": "대학",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5bmFWOFhVcXY0b0JDUTJqQmQyd3JWV284cC13QjkxVldaZ3hYemFrRmNfYzU0VV9GcTVSVjZwbTRObG4xNXo4TGFMLV9RQ3A2Y2h6NHZfRFYtWk1WYlNGU1BYdm9sVzRvQzFCZ0FB0gFzQVVfeXFMTm5TaWc0NVFxVXBXX05RQkxnVDlFTXBkb2hwVURDN0l0cWJHU1p5SldidUxrNDg3NjRhLTJEQ2R0SkdBMW45dG4yajg2RW51TlRHbFVsbENBWnl5UC1MckFPYnJkcXllN3JkNl96OFlhdUJqaw?oc=5"
+    },
+    {
+      "title": "대치동 학원 수업 이젠 안 통해… 사교육 지옥 끝났다",
+      "publisher": "조선일보",
+      "topic": "교사",
+      "type": "column",
+      "coverage": 1,
+      "url": "https://www.chosun.com/opinion/contribution/2026/12/22/M5OA4CEDIRBXRNKZBV27VHGLZE/"
+    }
+  ]
+}
